@@ -15,6 +15,9 @@ The player assigned to the **white pieces moves first**, while the player assign
 #### En Passant
 #### Promotion
 
+### Captures
+When a piece is captured, it is out of the game. We track which pieces are captured over the course of the game.
+
 ## Notation
 We want to make use of the **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) to have our program write down the moves being played as the game goes on. This would allow us to record and analyze our games in the future.
 
