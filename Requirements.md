@@ -7,7 +7,7 @@ A chessboard's initial setup is always the same. It is an **8x8 grid** where the
 ![image](https://user-images.githubusercontent.com/18519341/210668055-bd2c9b1a-94af-402c-935d-1cabc171e1ec.png)
 
 ## Turns
-The player assigned to the **white pieces moves first**, while the player assigned to the **black pieces** moves afterwards. This assignment process is arbitrary.
+The player assigned to the **white pieces moves first**, while the player assigned to the **black pieces** moves afterwards. This assignment is **arbitrary**.
 
 ### Legal Moves
 #### Movement Options During Check(mate)
