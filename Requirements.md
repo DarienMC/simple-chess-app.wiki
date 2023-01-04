@@ -4,17 +4,7 @@ The game of chess involves **two players** in perfect competition with one anoth
 ## Chessboard Setup
 A chessboard's initial setup is always the same. It is an **8x8 grid** where the rows are referred to as **ranks (1-8)** and the columns are referred to as **files (a-h)** with a set of white pieces and black pieces occupying specific squares. Typically, the grid contains an equal number of alternating **light squares** and **dark squares**.
 
-|     |  a  |  b  |  c  |  d  |  e  |  f  |  g  |  h  |     |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|**8**|     |     |     |     |     |     |     |     |**8**|
-|**7**|     |     |     |     |     |     |     |     |**7**|
-|**6**|     |     |     |     |     |     |     |     |**6**|
-|**5**|     |     |     |     |     |     |     |     |**5**|
-|**4**|     |     |     |     |     |     |     |     |**4**|
-|**3**|     |     |     |     |     |     |     |     |**3**|
-|**2**|     |     |     |     |     |     |     |     |**2**|
-|**1**|     |     |     |     |     |     |     |     |**1**|
-|     |**a**|**b**|**c**|**d**|**e**|**f**|**g**|**h**|     |
+![image](https://user-images.githubusercontent.com/18519341/210665521-ee4b2143-f859-4065-8afb-3ff7965530d8.png)
 
 
 ## Turns
