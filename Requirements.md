@@ -19,4 +19,4 @@ The player assigned to the **white pieces moves first**, while the player assign
 We want to make use of the **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) to have our program write down the moves being played as the game goes on. This would allow us to record and analyze our games in the future.
 
 ## Time Control
-Optionally, a game of chess could make use of two timers for each player to add some time pressure. If a chess game has this feature enabled, than player can win the game if their opponent's timer runs out.
+Optionally, a game of chess could make use of two timers (one for each player) to add some time pressure. If a chess game has this feature enabled, than player can win the game if their opponent's timer runs out.
