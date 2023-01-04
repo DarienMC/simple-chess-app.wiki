@@ -10,13 +10,13 @@ A chessboard's initial setup is always the same. It is an **8x8 grid** where the
 The player assigned to the **white pieces moves first**, while the player assigned to the **black pieces** moves afterwards. This assignment is **arbitrary**. Ideally, an agreement between the two players should occur before the game begins.
 
 ### Legal Moves
-#### Movement Options During Check(mate)
+#### Captures
+When a piece is captured, it is out of the game. We track which pieces are captured over the course of the game.
+#### Movement Options Involving Check(mate)
+When a check on a player's king occurs, their movement options are limited to legal moves that grants their king safety. When there exists no possible moves to secure their king, then that means their opponent checkmated them, and therefore won the game.
 #### Castling
 #### En Passant
 #### Promotion
-
-### Captures
-When a piece is captured, it is out of the game. We track which pieces are captured over the course of the game.
 
 ## Notation
 We want to make use of the **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) to have our program write down the moves being played as the game goes on. This would allow us to record and analyze our games in the future.
