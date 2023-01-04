@@ -1,5 +1,3 @@
-Welcome to the simple-chess-app wiki!
-
 Author: Darien Muse-Charbonneau
 
 This project is meant to demonstrate the skills I've developed during my Software Engineering undergraduate program at McGill University. 
