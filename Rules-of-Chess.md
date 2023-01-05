@@ -35,7 +35,7 @@ If they do not have any legal moves, then the game ends in either a win for thei
 Figure 2: The expected high-level flow of a typical chess game
 
 ## Checks
-A **check** condition occurs when a player moves a piece to a square such that it threatens to capture the opponent's king. 
+A **check** condition occurs when a player moves a piece to a square such that it exposes an attack to the opponent's king. 
 
 When a player is **in check**, their options are **strictly limited** to legal moves that **grant their king safety**. If no such moves exist, then they've been **checkmated**.
 
