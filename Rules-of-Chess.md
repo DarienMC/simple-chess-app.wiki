@@ -28,16 +28,6 @@ Moreover, the grid contains an equal number (32) of alternating **light squares*
 
 When it is a player's turn, they **must choose one legal move**. If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
 
-> Be sure to replace what's below with a flowchart instead
-
-Pseudocode for the core game loop below.
-```
-while(!gameEnded) {
-  whiteTurn();
-  blackTurn();
-}
-```
-
 # Legal Moves
 On each turn, a player has a finite set of legal moves that places at least one of their pieces onto a square it is not currently occupying. Each piece class has a set of unique movement and capture options. The set of finite legal moves that the player has is determined by the current configuration of all pieces on the chessboard.
 
