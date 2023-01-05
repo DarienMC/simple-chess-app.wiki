@@ -60,7 +60,7 @@ calculateAllLegalMoves(pieces, chessboard) {
 
 ## General Piece Movement
 
-A piece can only ever occupy one of the chessboard squares at any given moment.
+A piece can only ever occupy one square in any given chessboard configuration.
 
 A piece can be moved onto a square currently occupied by an opposite-color piece, resulting in the capture of an opponent's piece. When a piece is captured, it is removed from the chessboard.
 
