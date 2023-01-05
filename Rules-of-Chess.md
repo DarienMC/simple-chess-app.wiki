@@ -32,6 +32,8 @@ If they do not have any legal moves, then the game ends in either a win for thei
 
 ![chess_game_flow drawio](https://user-images.githubusercontent.com/18519341/210721851-998aaf79-3089-48c0-a77d-ae914200d673.png)
 
+Figure 2: The main flow of a typical chess game
+
 ## Checks
 A **check** condition occurs when a player moves a piece to a square such that it threatens to capture the opponent's king. 
 
