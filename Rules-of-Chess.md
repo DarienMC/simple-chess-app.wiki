@@ -49,10 +49,10 @@ On each turn, a player has a finite set of legal moves determined by the configu
 Pseudocode for calculating the set of legal moves below.
 
 ```
-calculateAllLegalMoves(pieces) {
+calculateAllLegalMoves(pieces, chessboard) {
   List legalMoves;  // empty
   foreach (p : pieces) {
-    legalMove.add(p.calculateLegalMoves());
+    legalMove.add(p.calculateLegalMoves(chessboard));
   }
   return legalMoves;
 }
