@@ -55,10 +55,10 @@ calculateAllLegalMoves(pieces) {
 ```
 
 ## The King
-The King (K ♔ ♚) may move exactly one square away from its current position in any direction (horizontally, vertically, diagonally). 
+The King (K ♔ ♚) may move or capture exactly one square away from its current position in any direction (horizontally, vertically, diagonally). 
 
 ### Castling
-There exists two types of castling: king-side and queen-side.
+There exists two types of castling: king-side (O-O) and queen-side (O-O-O).
 
 ## The Queen
 
