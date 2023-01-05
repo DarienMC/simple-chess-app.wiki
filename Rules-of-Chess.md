@@ -47,21 +47,21 @@ calculateAllLegalMoves(pieces) {
 }
 ```
 
-### The King
+## The King
 The King (K ♔ ♚) may move exactly one square away from its current position in any direction (horizontally, vertically, diagonally). 
 
-#### Checks
+### Checks
 A check condition occurs when a piece threatens it's opposite-color king. A piece cannot move such that it opens up its same-color king to an immediate check.
 
 When a check on a player's king occurs, their movement options are **strictly limited** to legal moves that **grant their king safety**. If there exists no legal moves, then it's **checkmate**.
 
-#### Castling
+### Castling
 There exists two types of castling: king-side and queen-side.
 
-### The Pawn
+## The Pawn
 
-#### En Passant
-#### Promotion
+### En Passant
+### Promotion
 
 # Notation
 We want to make use of the **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) to have our program write down the moves being played as the game goes on. This would allow us to record and analyze our games in the future.
