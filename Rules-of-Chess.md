@@ -2,11 +2,11 @@ These rules are based on FIDE's laws of chess as published in their handbook [he
 
 # Overview
 
-The game of chess involves **2 players** in perfect competition with one another by making **alternating turns**. 
+Chess is an abstract strategy board game where **2 players** are in perfect competition with one another by taking **alternating turns**. 
 
-A chess game is typically **won** when a player **checkmates** their opponent's king or if the opponent **resigns**. Optionally, a game of chess that incorporates **time controls** to limit how much time players can take to play their turns can be **won** if the opponent's **timer runs out**. 
+A player **wins** a chess game if they **checkmate** their opponent's king or if their opponent **resigns**. Optionally, a player wins a chess game that incorporates time controls if their opponent's **timer runs out**. 
 
-A **draw** may occur when we reach a **stalemate**, a **threefold repetition**, a **dead position**, or a **draw agreement**. 
+A **draw** occurs when a **stalemate**, a **threefold repetition**, a **dead position**, or a **draw agreement** is reached. 
 
 # Chessboard Setup
 ![image](https://user-images.githubusercontent.com/18519341/210668055-bd2c9b1a-94af-402c-935d-1cabc171e1ec.png)
