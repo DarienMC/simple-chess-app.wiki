@@ -26,7 +26,9 @@ Moreover, the grid contains an equal number (32) of alternating **light squares*
 ## Taking Turns
 **White always moves first**. **Black** moves afterwards. 
 
-When it is a player's turn, they **must choose one legal move**. If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
+When it is a player's turn, they **must choose one legal move** that places at least **one of their pieces onto a square it is not currently occupying**. 
+
+If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
 
 ## Checks
 A **check** condition occurs when a player moves a piece to a square such that it threatens to capture the opponent's king. 
@@ -36,9 +38,7 @@ When a player is **in check**, their options are **strictly limited** to legal m
 A piece cannot move such that it **exposes** its own king to an immediate check.
 
 # Legal Moves
-On each turn, a player has a finite set of legal moves that places at least one of their pieces onto a square it is not currently occupying. Each piece class has a set of unique movement and capture options. The set of finite legal moves that the player has is determined by the current configuration of all pieces on the chessboard.
-
-In general, if a same-color piece intervenes, then a piece cannot move there. If an opposite-color piece intervenes, then a piece (other than a pawn) may capture there if and only if it does not expose its same-color king to an immediate check. When a piece is captured, it is out of the game. We track which pieces are captured over the course of the game. 
+On each turn, a player has a finite set of legal moves determined by the configuration of all pieces on the chessboard on their turn.
 
 > Be sure to replace what's below with a flowchart instead
 
@@ -53,6 +53,16 @@ calculateAllLegalMoves(pieces) {
   return legalMoves;
 }
 ```
+
+## General Piece Movement
+
+A piece cannot be moved onto a square currently occupied by another same-color piece.
+
+A piece cannot be moved onto any square such it exposes its same-color king to an immediate check. 
+
+A piece can be moved onto a square currently occupied by an opposite-color piece, resulting in the capture of that piece. When a piece is captured, it is out of the game. We track which pieces are captured over the course of the game.
+
+Each piece class has a set of unique movement and capture options.
 
 ## The King
 The King (K ♔ ♚) may move or capture exactly one square away from its current position in any direction (horizontally, vertically, diagonally). 
