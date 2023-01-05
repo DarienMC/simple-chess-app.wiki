@@ -1,4 +1,4 @@
-The game of chess involves **two players** in perfect competition with one another by making **alternating turns**. A chess game is typically **won** when a player **checkmates** their opponent's king or if the opponent **resigns**. A **draw** may occur when we reach a **stalemate**, a **threefold repetition**, a **dead position**, or a **draw agreement**. We may choose to expand on these endgame conditions should we incorporate time control in the future.
+The game of chess involves **2 players** in perfect competition with one another by making **alternating turns**. A chess game is typically **won** when a player **checkmates** their opponent's king or if the opponent **resigns**. A **draw** may occur when we reach a **stalemate**, a **threefold repetition**, a **dead position**, or a **draw agreement**. We may choose to expand on these endgame conditions should we incorporate time control in the future.
 
 # Chessboard Setup
 ![image](https://user-images.githubusercontent.com/18519341/210668055-bd2c9b1a-94af-402c-935d-1cabc171e1ec.png)
