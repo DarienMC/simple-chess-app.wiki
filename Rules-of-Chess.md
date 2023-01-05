@@ -52,7 +52,7 @@ Pseudocode for calculating the set of legal moves below.
 calculateAllLegalMoves(pieces, chessboard) {
   List legalMoves;  // empty
   foreach (p : pieces) {
-    legalMove.add(p.calculateLegalMoves(chessboard));
+    legalMoves.add(p.calculateLegalMoves(chessboard));
   }
   return legalMoves;
 }
