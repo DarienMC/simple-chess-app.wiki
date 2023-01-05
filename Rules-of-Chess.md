@@ -24,7 +24,7 @@ The set of white pieces and the set of black pieces have equal material: 1 **Kin
 Moreover, the grid contains an equal number (32) of alternating **light squares** and **dark squares**.
 
 ## Taking Turns
-**White always moves first**, while **Black** moves afterwards. 
+**White always moves first**. **Black** moves afterwards. 
 
 When it is a player's turn, they **must choose one legal move**. If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
 
