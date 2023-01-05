@@ -1,12 +1,16 @@
-Document based on FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023).
+The goal of this document is to state the core rules of chess in the most concise language possible such that noun analysis may be used to design application's model.
+
+Referenced FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023). 
+
+> Note: to distinguish the position of a single piece from the collective position of all pieces, we use the term configuration to refer to the latter. 
 
 # Overview
 
-Chess is an abstract strategy board game where **2 players** are in competition with one another by taking **alternating turns** to **move one of their pieces**. 
-
-The player assigned to the **set of white pieces** is labeled as **White**. Likewise, the player assigned to the **set of black pieces** is labeled as **Black**. 
+Chess is an abstract strategy board game where **two competing players** take **alternating turns** to **move their pieces** over a **chessboard**. 
 
 The assignment of player **roles** is made **arbitrarily** before a game begins. 
+
+The player assigned to **White** controls the **set of white pieces**. The player assigned to **Black** controls the **set of black pieces**. 
 
 A player **wins** a chess game if they **checkmate** their opponent's king or if their opponent **resigns**. Optionally, a player wins a chess game that incorporates time controls if their opponent's **timer runs out**. 
 
