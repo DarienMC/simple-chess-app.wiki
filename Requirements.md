@@ -9,7 +9,7 @@ A chessboard's initial setup is always the same. It is an **8x8 grid** where the
 ## Turns
 The player assigned to the **white pieces moves first**, while the player assigned to the **black pieces** moves afterwards. This assignment is **arbitrary**. Ideally, an agreement between the two players should occur before the game begins.
 
-When it is a player's turn, they **must choose one legal move**. If they do not have any legal moves, the game is ended, resulting in either a win for their opponent or a stalemate.
+When it is a player's turn, they **must choose one legal move**. If they do not have any legal moves, then the game ends, resulting in either a win for their opponent or a stalemate.
 
 ### Legal Moves
 On each turn, a player has a finite set of legal moves that places at least one of their pieces onto a square it is not currently occupying. Each piece class has a set of unique movement and capture options. So, the set of finite legal moves that the player has is determined by the current position of all the pieces on the chessboard.
