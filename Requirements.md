@@ -9,10 +9,18 @@ A chessboard's initial setup is always the same. It is an **8x8 grid** where the
 ## Turns
 The player assigned to the **white pieces moves first**, while the player assigned to the **black pieces** moves afterwards. This assignment is **arbitrary**. Ideally, an agreement between the two players should occur before the game begins.
 
+```
+while(!gameEnded):
+  whiteTurn()
+  blackTurn()
+
+display(EndResult)
+```
+
 When it is a player's turn, they **must choose one legal move**. If they do not have any legal moves, then the game ends, resulting in either a win for their opponent or a stalemate.
 
 ### Legal Moves
-On each turn, a player has a finite set of legal moves that places at least one of their pieces onto a square it is not currently occupying. Each piece class has a set of unique movement and capture options. So, the set of finite legal moves that the player has is determined by the current position of all the pieces on the chessboard.
+On each turn, a player has a finite set of legal moves that places at least one of their pieces onto a square it is not currently occupying. Each piece class has a set of unique movement and capture options. The set of finite legal moves that the player has is determined by the current configuration of all pieces on the chessboard.
 
 In general, if a same-color piece intervenes, then a piece cannot move there. If an opposite-color piece intervenes, then a piece (other than a pawn) may capture there if and only if it does not lead to an immediate check on its same-color king. When a piece is captured, it is out of the game. We track which pieces are captured over the course of the game.
 
