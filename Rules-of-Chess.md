@@ -2,7 +2,7 @@ These rules are based on FIDE's laws of chess as published in their handbook [he
 
 # Overview
 
-Chess is an abstract strategy board game where **2 players** are in competition with one another by taking **alternating turns** to move one of their pieces. 
+Chess is an abstract strategy board game where **2 players** are in competition with one another by taking **alternating turns** to **move one of their pieces**. 
 
 The player assigned to the **set of white pieces** is labeled as **White**. Likewise, the player assigned to the **set of black pieces** is labeled as **Black**. 
 
