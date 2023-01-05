@@ -2,21 +2,26 @@ These rules are based on FIDE's laws of chess as published in their handbook [he
 
 # Overview
 
-Chess is an abstract strategy board game where **2 players** are in perfect competition with one another by taking **alternating turns**. 
+Chess is an abstract strategy board game where **2 players** are in competition with one another by taking **alternating turns**. 
+
+The player assigned to the **set of white pieces** is labeled as **White**. Likewise, the player assigned to the **set of black pieces** is labeled as **Black**. White is always **first to move**.
 
 A player **wins** a chess game if they **checkmate** their opponent's king or if their opponent **resigns**. Optionally, a player wins a chess game that incorporates time controls if their opponent's **timer runs out**. 
 
 A **draw** occurs when a **stalemate**, a **threefold repetition**, a **dead position**, or a **draw agreement** is reached. 
 
-# Chessboard Setup
+## Chessboard Setup
 ![image](https://user-images.githubusercontent.com/18519341/210668055-bd2c9b1a-94af-402c-935d-1cabc171e1ec.png)
 
 Figure 1: The initial chessboard configuration for a standard game of chess.
 
-A chessboard's initial setup (Fig. 1) is always the same. It is an **8x8 grid** where the rows are referred to as **ranks (1-8)** and the columns are referred to as **files (a-h)** with a set of **white pieces** and **black pieces** occupying specific squares. The set of white pieces and the set of black pieces have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙. Moreover, the grid contains an equal number (32) of alternating **light squares** and **dark squares**.
+A chessboard's initial setup (Fig. 1) is always the same. It is an **8x8 grid** where the rows are referred to as **ranks (1-8)** and the columns are referred to as **files (a-h)** with a set of **white pieces** and **black pieces** occupying specific squares. 
 
+The set of white pieces and the set of black pieces have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙. 
 
-# Turns
+Moreover, the grid contains an equal number (32) of alternating **light squares** and **dark squares**.
+
+# Taking Turns
 The player assigned to the **white pieces moves first**, while the player assigned to the **black pieces** moves afterwards. This assignment is **arbitrary**. Ideally, an agreement between the two players should occur before the game begins. 
 
 > Be sure to replace what's below with a flowchart instead
