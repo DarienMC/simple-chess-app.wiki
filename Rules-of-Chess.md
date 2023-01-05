@@ -28,6 +28,13 @@ Moreover, the grid contains an equal number (32) of alternating **light squares*
 
 When it is a player's turn, they **must choose one legal move**. If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
 
+## Checks
+A **check** condition occurs when a player moves a piece to a square such that it threatens to capture the opponent's king. 
+
+When a player is **in check**, their options are **strictly limited** to legal moves that **grant their king safety**. If no such moves exist, then they've been **checkmated**.
+
+A piece cannot move such that it **exposes** its own king to an immediate check.
+
 # Legal Moves
 On each turn, a player has a finite set of legal moves that places at least one of their pieces onto a square it is not currently occupying. Each piece class has a set of unique movement and capture options. The set of finite legal moves that the player has is determined by the current configuration of all pieces on the chessboard.
 
@@ -49,11 +56,6 @@ calculateAllLegalMoves(pieces) {
 
 ## The King
 The King (K ♔ ♚) may move exactly one square away from its current position in any direction (horizontally, vertically, diagonally). 
-
-### Checks
-A check condition occurs when a piece threatens its opposite-color king. A piece cannot move such that it opens up its same-color king to an immediate check.
-
-When a check on a player's king occurs, their options are **strictly limited** to legal moves that **grant their king safety**. If there exists no moves, then they've been **checkmated**.
 
 ### Castling
 There exists two types of castling: king-side and queen-side.
