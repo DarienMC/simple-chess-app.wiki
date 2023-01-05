@@ -81,6 +81,11 @@ There exists two types of castling: king-side (O-O) and queen-side (O-O-O).
 ## The Rook
 
 ## The Pawn
+On its first move, a pawn may move up to two squares in front of it, so long as no other piece is occupying them.
+
+At any other time, a pawn may only move one square in front of it, so long as no other piece is occupying it.
+
+A pawn may capture a opposite-color piece occupying one square diagonally in front of it.
 
 ### En Passant
 ### Promotion
