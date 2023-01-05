@@ -1,3 +1,6 @@
+# Simple Chess Application
+## Features
+
 # Rules of Chess
 The game of chess involves **two players** in perfect competition with one another by making **alternating turns**. A chess game is typically **won** when a player **checkmates** their opponent's king or if the opponent **resigns**. A **draw** may occur when we reach a **stalemate**, a **threefold repetition**, a **dead position**, or a **draw agreement**. We may choose to expand on these endgame conditions should we incorporate time control in the future.
 
@@ -62,4 +65,4 @@ There exists two types of castling: king-side and queen-side.
 We want to make use of the **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) to have our program write down the moves being played as the game goes on. This would allow us to record and analyze our games in the future.
 
 ## Time Control
-Optionally, a game of chess could make use of two timers (one for each player) to add some time pressure. If a chess game has this feature enabled, than player can win the game if their opponent's timer runs out.
+Optionally, a game of chess could make use of two timers (one for each player) to add some time pressure. If a chess game has this feature enabled, then player can win the game if their opponent's timer runs out. 
