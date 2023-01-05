@@ -58,6 +58,14 @@ When a check on a player's king occurs, their options are **strictly limited** t
 ### Castling
 There exists two types of castling: king-side and queen-side.
 
+## The Queen
+
+## The Bishop
+
+## The Knight
+
+## The Rook
+
 ## The Pawn
 
 ### En Passant
