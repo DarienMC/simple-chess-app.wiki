@@ -4,9 +4,9 @@ These rules are based on FIDE's laws of chess as published in their handbook [he
 
 Chess is an abstract strategy board game where **2 players** are in competition with one another by taking **alternating turns**. 
 
-The assignment of player **roles** is made **arbitrarily** before a game begins. 
-
 The player assigned to the **set of white pieces** is labeled as **White**. Likewise, the player assigned to the **set of black pieces** is labeled as **Black**. 
+
+The assignment of player **roles** is made **arbitrarily** before a game begins. 
 
 A player **wins** a chess game if they **checkmate** their opponent's king or if their opponent **resigns**. Optionally, a player wins a chess game that incorporates time controls if their opponent's **timer runs out**. 
 
