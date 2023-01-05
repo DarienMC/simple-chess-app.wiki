@@ -12,7 +12,7 @@ The player assigned to the **white pieces moves first**, while the player assign
 When it is a player's turn, they **must choose one legal move**. If they do not have any legal moves, the game is ended, resulting in either a win for their opponent or a stalemate.
 
 ### Legal Moves
-Each piece class has a set of unique movement and capture options. On each turn, a player has a finite set of legal moves that places at least one piece onto a square it is not currently occupying. 
+On each turn, a player has a finite set of legal moves that places at least one of their pieces onto a square it is not currently occupying. Each piece class has a set of unique movement and capture options. So, the set of finite legal moves that the player has is determined by the current position of all the pieces on the chessboard.
 
 In general, if a same-color piece intervenes, then a piece cannot move there. If an opposite-color piece intervenes, then a piece (other than a pawn) may capture there if and only if it does not lead to an immediate check on its same-color king. When a piece is captured, it is out of the game. We track which pieces are captured over the course of the game.
 
