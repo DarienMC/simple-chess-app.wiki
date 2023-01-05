@@ -9,14 +9,28 @@ A chessboard's initial setup is always the same. It is an **8x8 grid** where the
 ## Turns
 The player assigned to the **white pieces moves first**, while the player assigned to the **black pieces** moves afterwards. This assignment is **arbitrary**. Ideally, an agreement between the two players should occur before the game begins.
 
+When it is a player's turn, they **must choose one legal move**. If they do not have any legal moves, the game is ended, resulting in either a win for their opponent or a stalemate.
+
 ### Legal Moves
-#### Captures
-When a piece is captured, it is out of the game. We track which pieces are captured over the course of the game.
-#### Movement Options Involving Check(mate)
-When a check on a player's king occurs, their movement options are limited to legal moves that grants their king safety. When there exists no possible moves to secure their king, then that means their opponent checkmated them, and therefore won the game.
-#### Castling
-#### En Passant
-#### Promotion
+Each piece class has a set of unique movement and capture options. On each turn, a player has a finite set of legal moves that places at least one piece onto a square it is not currently occupying. 
+
+In general, if a same-color piece intervenes, then the piece may not move there. If an opposite-color piece intervenes, then the piece may capture there if and only if it does not lead to an immediate check on its same-color king. When a piece is captured, it is out of the game. We track which pieces are captured over the course of the game.
+
+#### The King
+The King (K ♔ ♚) may move exactly one square away from its current position in any direction (horizontally, vertically, diagonally). 
+
+##### Checks
+A check condition occurs when a piece threatens it's opposite color king. A piece cannot move such that its king to an immediate check.
+
+When a check on a player's king occurs, their movement options are **strictly limited** to legal moves that **grants their king safety**. If there exists no legal moves, then it's **checkmate**.
+
+##### Castling
+There exists two types of castling: king-side and queen-side.
+
+#### The Pawn
+
+##### En Passant
+##### Promotion
 
 ## Notation
 We want to make use of the **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) to have our program write down the moves being played as the game goes on. This would allow us to record and analyze our games in the future.
