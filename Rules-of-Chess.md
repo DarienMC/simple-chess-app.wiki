@@ -1,4 +1,4 @@
-These rules are based on FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023).
+Document based on FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023).
 
 # Overview
 
