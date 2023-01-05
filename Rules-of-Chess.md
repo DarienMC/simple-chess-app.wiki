@@ -30,6 +30,8 @@ When it is a player's turn, they **must choose one legal move** that places at l
 
 If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
 
+![chess_game_flow drawio](https://user-images.githubusercontent.com/18519341/210721851-998aaf79-3089-48c0-a77d-ae914200d673.png)
+
 ## Checks
 A **check** condition occurs when a player moves a piece to a square such that it threatens to capture the opponent's king. 
 
