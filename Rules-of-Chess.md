@@ -53,7 +53,7 @@ The King (K ♔ ♚) may move exactly one square away from its current position 
 ### Checks
 A check condition occurs when a piece threatens its opposite-color king. A piece cannot move such that it opens up its same-color king to an immediate check.
 
-When a check on a player's king occurs, their movement options are **strictly limited** to legal moves that **grant their king safety**. If there exists no legal moves, then it's **checkmate**.
+When a check on a player's king occurs, their options are **strictly limited** to legal moves that **grant their king safety**. If there exists no moves, then they've been **checkmated**.
 
 ### Castling
 There exists two types of castling: king-side and queen-side.
