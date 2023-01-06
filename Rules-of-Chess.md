@@ -45,7 +45,7 @@ A **check** condition occurs when a player makes a move such that it exposes an 
 
 When the opponent is **in check**, their moves are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then the player wins by **checkmate**.
 
-A player cannot make a move such that it **exposes** its own king to an immediate check.
+A player cannot make a move such that it **exposes** its own king to an immediate check in the follow-up position.
 
 # Legal Moves
 > Note: A chess piece's **movement** is a piece's **finite set of potential moves** it provides to a player to change the position, while a player's **move** is their committed selection from their **finite set of legal moves** to change the position.
