@@ -21,7 +21,7 @@ A **draw** occurs when a **stalemate**, a **threefold repetition**, a **dead pos
 
 Figure 1: The initial chessboard position for a standard game of chess.
 
-A chessboard's initial position for a standard game of chess (Fig. 1) is always the same. It is an **8x8 grid** where the rows are referred to as **ranks (1-8)** and the columns are referred to as **files (a-h)** with a set of **white pieces** and **black pieces** occupying specific squares. 
+A chessboard's initial position for a standard game of chess (Fig. 1) is always the same. It is an **8x8 grid** where the rows are referred to as **ranks (1-8)** and the columns are referred to as **files (a-h)** with a set of **white pieces** and **black pieces** placed onto specific squares. 
 
 The set of white pieces and the set of black pieces have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙.
 
@@ -39,22 +39,22 @@ If they do not have any legal moves, then the game ends in either a win for thei
 Figure 2: The expected high-level flow of a typical chess game
 
 ## Checks
-A **check** condition occurs when a player moves a piece onto a square such that it exposes an attack to the opponent's king. 
+A **check** condition occurs when a player makes a move such that it exposes an attack to the opponent's king. 
 
-When the opponent is **in check**, their options are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then the player wins by **checkmate**.
+When the opponent is **in check**, their moves are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then the player wins by **checkmate**.
 
-A player cannot move a piece such that it **exposes** its own king to an immediate check.
+A player cannot make a move such that it **exposes** its own king to an immediate check.
 
 # Legal Moves
-On each turn, a player has a finite set of legal moves determined by the chessboard position on their turn.
+On each turn, a player has a finite set of legal moves determined by the chessboard's position on their turn.
 
 Pseudocode for calculating the set of legal moves below.
 
 ```
-calculateAllLegalMoves(pieces, chessboard) {
+calculateAllLegalMoves(position, color) {
   List legalMoves;  // empty
-  foreach (p : pieces) {
-    legalMoves.add(p.calculateLegalMoves(chessboard));
+  foreach (piece : position) {
+    if (piece.color == color) legalMoves.add(piece.calculateLegalMoves(position));
   }
   return legalMoves;
 }
