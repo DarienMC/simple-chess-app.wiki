@@ -106,6 +106,8 @@ There exists two types of castling: king-side and queen-side.
 ## The Queen
 The Queen may travel to any square away from its current placement in any continuous direction (horizontally, vertically, diagonally) unless a piece intervenes in the position. 
 
+The Queen can never travel beyond an intervening piece. 
+
 The Queen may capture any intervening opposite-color piece. 
 
 Upon capturing a piece, the Queen is placed on the square the captured piece occupied in the subsequent position.
@@ -117,6 +119,8 @@ Figure 4: A white Queen on d4 with placement options highlighted in blue and cap
 ## The Bishop
 The Bishop may travel to any square away from its current placement in any continuous diagonal direction unless a piece intervenes in the position. 
 
+The Bishop can never travel beyond an intervening piece. 
+
 The Bishop may capture any intervening opposite-color piece.
 
 Upon capturing a piece, the Bishop is placed on the square the captured piece occupied in the subsequent position.
@@ -126,12 +130,20 @@ Upon capturing a piece, the Bishop is placed on the square the captured piece oc
 Figure 5: A white Bishop on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Bishop's general movement options.
 
 ## The Knight
+The Knight may travel to any square that is exactly at an L-distance away from its current placement unless a piece intervenes in the position. We're defining this L-distance kinda terribly at this time. 
+
+The Knight may capture any intervening opposite-color piece.
+
+Upon capturing a piece, the Knight is placed on the square the captured piece occupied in the subsequent position.
+
 ![image](https://user-images.githubusercontent.com/18519341/211103449-417fce25-6511-406f-a49d-13473813425a.png)
 
 Figure 6: A white Knight on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Knight's general movement options.
 
 ## The Rook
 The Rook may travel to any square away from its current placement in any continuous horizontal or vertical direction unless a piece intervenes in the position. 
+
+The Rook can never travel beyond an intervening piece. 
 
 The Rook may capture any intervening opposite-color piece.
 
