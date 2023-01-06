@@ -51,13 +51,13 @@ On each turn, a player has a finite set of legal moves determined by the chessbo
 Pseudocode for calculating the set of legal moves below.
 
 ```
-calculateAllLegalMoves(position, turnColor) {
+calculateAllLegalMoves(position, turnColor):
   List legalMoves;  // empty
-  foreach (piece : position) {
-    if (piece.color == turnColor) legalMoves.add(piece.calculateLegalMoves(position));
-  }
+  for each piece in position:
+    if (piece.color == turnColor): 
+      legalMoves.add(piece.calculateLegalMoves(position));
+  
   return legalMoves;
-}
 ```
 
 ## General Piece Movement
