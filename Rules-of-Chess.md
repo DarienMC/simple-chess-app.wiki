@@ -85,7 +85,7 @@ The King may be placed exactly one square away from its current placement in any
 
 The King may capture an opposite-color piece exactly one square away from its current placement in any direction (horizontally, vertically, diagonally). 
 
-Upon capturing an opposite-color piece, the King is placed on the square the captured piece occupied in the subsequent position.
+Upon capturing a piece, the King is placed on the square the captured piece occupied in the subsequent position.
 
 ![image](https://user-images.githubusercontent.com/18519341/211101447-e246e5d5-a60b-4bb7-8cb6-150feb2f33cc.png)
 
@@ -104,7 +104,7 @@ The Queen may be placed onto any square away from its current placement in any c
 
 The Queen may capture any intervening opposite-color piece. 
 
-Upon capturing a piece, the Queen is placed on the square the captured piece occupied.
+Upon capturing a piece, the Queen is placed on the square the captured piece occupied in the subsequent position.
 
 ![image](https://user-images.githubusercontent.com/18519341/211104180-3af77aa4-b917-4c48-b947-f81d473a24ec.png)
 
@@ -115,7 +115,7 @@ The Bishop may be placed onto any square away from its current placement in any 
 
 The Bishop may capture any intervening opposite-color piece.
 
-Upon capturing a piece, the Bishop is placed on the square the captured piece occupied.
+Upon capturing a piece, the Bishop is placed on the square the captured piece occupied in the subsequent position.
 
 ![image](https://user-images.githubusercontent.com/18519341/211096438-bd9839c6-de4c-486b-918c-901cec4b4316.png)
 
@@ -131,7 +131,7 @@ The Rook may be placed onto any square away from its current placement in any co
 
 The Rook may capture any intervening opposite-color piece.
 
-Upon capturing a piece, the Rook is placed on the square the captured piece occupied.
+Upon capturing a piece, the Rook is placed on the square the captured piece occupied in the subsequent position.
 
 ![image](https://user-images.githubusercontent.com/18519341/211104043-62261344-d4c0-4520-a7e6-659ab2b561ca.png)
 
@@ -144,7 +144,9 @@ The pawn may be placed exactly one square away from its current placement in fro
 
 Only on its first move, the pawn may be placed exactly two squares away from its current placement in front of it, so long as no other piece intervenes.
 
-A pawn may capture a opposite-color piece occupying one square diagonally in front of it.
+A pawn may capture an opposite-color piece occupying one square diagonally in front of it.
+
+Upon capturing a piece, the Pawn is placed on the square the captured piece occupied in the subsequent position, unless they performed a special en passant capture.
 
 ### Promotion
 Upon being placed onto a square along the opponent's back rank, a pawn must be exchanged for either a new same-color Queen, Rook, Knight, or Bishop.
