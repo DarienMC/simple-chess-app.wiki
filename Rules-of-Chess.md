@@ -30,7 +30,7 @@ Moreover, the grid contains an equal number (32) of alternating **light squares*
 ## Taking Turns
 **White always moves first**. **Black** moves afterwards. 
 
-When it is a player's turn, they **must choose one legal move** that places at least **one of their pieces onto a square it is not currently occupying**. 
+When it is a player's turn, they **must choose one legal move** that places at least **one of their pieces onto a square they are not currently occupying**. 
 
 If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
 
