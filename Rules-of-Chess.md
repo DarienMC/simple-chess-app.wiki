@@ -47,7 +47,7 @@ A **check** condition occurs when a player makes a move such that it exposes an 
 
 When the opponent is **in check**, their moves are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then the player wins by **checkmate**.
 
-A player cannot make a move such that it **exposes** its own king to an immediate check in the follow-up position.
+A player cannot make a move such that it **exposes** its own king to an immediate check in the subsequent position.
 
 # Legal Moves
 On each turn, a player must make a move. To make a move, they **select exactly one move** from a **finite set of legal moves** determined by their **assigned role** and the **position** on their turn. 
@@ -68,24 +68,29 @@ calculateLegalMoves(position, turnColor):
 ```
 
 ## General Piece Movement Rules
-A piece can only ever occupy up to exactly one square in any given chessboard position.
+A piece can only occupy up to one square in any given position.
 
-A piece cannot be placed onto a square currently occupied by a same-color piece.
+A piece can never be placed onto a square that is occupied by a same-color piece in any given position.
 
-A piece can be placed onto a square currently occupied by an opposite-color piece, resulting in the capture of an opponent's piece. 
+A piece can never be placed onto a square such that it exposes its same-color king to an immediate check in the subsequent position. 
 
-A piece that is captured is removed from the chessboard.
+A piece can only capture opposite-color pieces in any given position. 
 
-A piece cannot be placed onto a square such that it exposes its same-color king to an immediate check. 
+A piece gets captured is immediately removed from the chessboard in the subsequent position.
 
-Each piece class has a unique range of **placement** and **capture** options.
+Each piece class has a unique range of **placement** and **capture** rules.
 
 ## The King
-The King may move or capture exactly one square away from its current placement in any direction (horizontally, vertically, diagonally). 
+The King may be placed exactly one square away from its current placement in any direction (horizontally, vertically, diagonally) unless a piece intervenes. 
+
+The King may capture an opposite-color piece exactly one square away from its current placement in any direction (horizontally, vertically, diagonally). 
+
+Upon capturing an opposite-color piece, the King is placed on the square the captured piece occupied in the subsequent position.
 
 ![image](https://user-images.githubusercontent.com/18519341/211101447-e246e5d5-a60b-4bb7-8cb6-150feb2f33cc.png)
 
-Figure 3: A white King on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a King's general movement options. Note how the white King cannot be placed on c5 because that would expose itself to an attack by the black Bishop on f8 in the follow-up position. Note how the white King cannot capture on e3 because that would expose itself to an attack by the black Rook on e4 in the follow-up position. 
+Figure 3: A white King on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a King's general movement options. Note how the white King cannot be placed on c5 because that would expose itself to an attack by the black Bishop on f8 in the subsequent position. Note how the white King cannot capture on e3 because that would expose itself to an attack by the black Rook on e4 in the subsequent position. 
+
 ### Castling
 Castling involves the movement of two pieces on one turn: a King and a Rook.
 
@@ -95,11 +100,23 @@ There exists two types of castling: king-side and queen-side.
 #### Queen-side Castling
 
 ## The Queen
+The Queen may be placed onto any square away from its current placement in any continuous direction (horizontally, vertically, diagonally) unless another piece intervenes. 
+
+The Queen may capture any intervening opposite-color piece. 
+
+Upon capturing a piece, the Queen is placed on the square the captured piece occupied.
+
 ![image](https://user-images.githubusercontent.com/18519341/211104180-3af77aa4-b917-4c48-b947-f81d473a24ec.png)
 
 Figure 4: A white Queen on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Queen's general movement options.
 
 ## The Bishop
+The Bishop may be placed onto any square away from its current placement in any continuous diagonal direction unless another piece intervenes. 
+
+The Bishop may capture any intervening opposite-color piece.
+
+Upon capturing a piece, the Bishop is placed on the square the captured piece occupied.
+
 ![image](https://user-images.githubusercontent.com/18519341/211096438-bd9839c6-de4c-486b-918c-901cec4b4316.png)
 
 Figure 5: A white Bishop on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Bishop's general movement options.
@@ -110,14 +127,22 @@ Figure 5: A white Bishop on d4 with placement options highlighted in blue and ca
 Figure 6: A white Knight on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Knight's general movement options.
 
 ## The Rook
+The Rook may be placed onto any square away from its current placement in any continuous horizontal or vertical direction unless another piece intervenes. 
+
+The Rook may capture any intervening opposite-color piece.
+
+Upon capturing a piece, the Rook is placed on the square the captured piece occupied.
+
 ![image](https://user-images.githubusercontent.com/18519341/211104043-62261344-d4c0-4520-a7e6-659ab2b561ca.png)
 
 Figure 7: A white Rook on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Rook's general movement options.
 
 ## The Pawn
-Only on its first move, a pawn may move up to two squares in front of it, so long as no other piece is occupying or intervening them.
+The Pawn may only be placed onto squares in front of it.
 
-At any other time, a pawn may only move one square directly in front of it, so long as no other piece is occupying it.
+The pawn may be placed exactly one square away from its current placement in front of it, so long as no other piece intervenes.
+
+Only on its first move, the pawn may be placed exactly two squares away from its current placement in front of it, so long as no other piece intervenes.
 
 A pawn may capture a opposite-color piece occupying one square diagonally in front of it.
 
