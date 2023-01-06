@@ -50,14 +50,14 @@ A player cannot make a move such that it **exposes** its own king to an immediat
 # Legal Moves
 > Note: A chess piece's **movement** is a piece's **finite set of potential moves** it provides to a player to change the position, while a player's **move** is their committed selection from their **finite set of legal moves** to change the position.
 
-On each turn, a player has a finite set of legal moves determined by their **assigned role**, the **position** on their turn, and the **sum of their pieces' individual movement options**. 
+On each turn, a player must make a move. To make a move, they **select exactly one move** from a **finite set of legal moves** determined by their **assigned role** and the **position** on their turn. 
 
-One could say that a player's set of legal moves is **partitioned** by the **movement of each their pieces**.
+One could say that a player's set of **legal moves** in any given **position** is **partitioned** by the **movement of each their pieces**.
 
-Pseudocode for calculating the set of a legal moves on any given turn is below.
+Pseudocode for calculating a player's set of a legal moves on any given turn is below.
 
 ```
-calculateTurnLegalMoves(position, turnColor)
+calculateAllLegalMoves(position, turnColor)
 {
   List legalMoves;  // empty
   for each piece in position
