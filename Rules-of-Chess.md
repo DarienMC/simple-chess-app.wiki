@@ -76,7 +76,7 @@ A piece can never be placed onto a square such that it exposes its same-color ki
 
 A piece is said to **travel** to a square when it is placed onto an currently unoccupied square in the subsequent position.
 
-A piece is said to **capture** onto a square when it is placed onto square such that it results in the removal of another piece from the subsequent position.
+A piece is said to **capture** onto a square when it is placed onto square such that it results in the removal of a piece from the chessboard in the subsequent position.
 
 A piece can only capture opposite-color pieces in any given position. 
 
