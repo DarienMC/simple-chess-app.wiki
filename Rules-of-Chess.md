@@ -2,7 +2,7 @@ The goal of this document is to state the core rules of chess in the most concis
 
 Referenced FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023). 
 
-> Note: to distinguish the location of a single piece on a chessboard from the collective configuration of all pieces on a chessboard, we use the term **placement** for the former and **position** to refer to the latter. The change of placement of pieces during one turn is referred to as a **move**.
+> Note: to distinguish the location of a single piece on a chessboard from the collective configuration of all pieces on a chessboard, we use the term **placement** for the former and **position** to refer to the latter. The change from one position to another decided on one's turn is referred to as a **move**.
 
 # Overview
 
@@ -30,7 +30,9 @@ Moreover, the grid contains an equal number (32) of alternating **light squares*
 ## Taking Turns
 **White always moves first**. **Black** moves afterwards. 
 
-When it is a player's turn, they **must choose one legal move** that places at least **one of their pieces onto a square they are not currently occupying**. 
+When it is a player's turn, they **must choose one legal move** that **alters the position**. 
+
+This involves a **change in placement** of at least **one of their pieces onto a square they are not currently occupying**. 
 
 If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
 
@@ -46,9 +48,13 @@ When the opponent is **in check**, their moves are **strictly limited** to legal
 A player cannot make a move such that it **exposes** its own king to an immediate check.
 
 # Legal Moves
-On each turn, a player has a finite set of legal moves determined by their assigned role in the game and the chessboard's position on their turn.
+> Note: A chess piece's **movement** is a piece's **finite set of potential moves** it provides to a player to change the position, while a player's **move** is their committed selection from their **finite set of legal moves** to change the position.
 
-Pseudocode for calculating the set of legal moves below.
+On each turn, a player has a finite set of legal moves determined by their **assigned role**, the **position** on their turn, and the **sum of their pieces' individual movement options**. 
+
+One could say that a player's set of legal moves is **partitioned** by the **movement of each their pieces**.
+
+Pseudocode for calculating the set of a legal moves on any given turn is below.
 
 ```
 calculateTurnLegalMoves(position, turnColor)
@@ -64,17 +70,16 @@ calculateTurnLegalMoves(position, turnColor)
 }
 ```
 
-## General Piece Movement
+## General Piece Movement Rules
+A piece can only ever occupy up to exactly one square in any given chessboard position.
 
-A piece can only ever occupy one square in any given chessboard position.
+A piece cannot be placed onto a square currently occupied by a same-color piece.
 
-A piece can be moved onto a square currently occupied by an opposite-color piece, resulting in the capture of an opponent's piece. 
+A piece can be placed onto a square currently occupied by an opposite-color piece, resulting in the capture of an opponent's piece. 
 
 A piece that is captured is removed from the chessboard.
 
-A piece cannot be moved onto a square currently occupied by a same-color piece.
-
-A piece cannot be moved onto any square such it exposes its same-color king to an immediate check. 
+A piece cannot be placed onto a square such that it exposes its same-color king to an immediate check. 
 
 Each piece class has a set of unique movement and capture options.
 
@@ -82,7 +87,12 @@ Each piece class has a set of unique movement and capture options.
 The King may move or capture exactly one square away from its current placement in any direction (horizontally, vertically, diagonally). 
 
 ### Castling
-There exists two types of castling: king-side (O-O) and queen-side (O-O-O).
+Castling involves the movement of two pieces on one turn: a King and a Rook.
+
+There exists two types of castling: king-side and queen-side.
+#### King-side Castling
+
+#### Queen-side Castling
 
 ## The Queen
 
