@@ -78,7 +78,7 @@ A piece that is captured is removed from the chessboard.
 
 A piece cannot be placed onto a square such that it exposes its same-color king to an immediate check. 
 
-Each piece class has a unique **range** of placement and capture options.
+Each piece class has a unique range of **placement** and **capture** options.
 
 ## The King
 The King may move or capture exactly one square away from its current placement in any direction (horizontally, vertically, diagonally). 
