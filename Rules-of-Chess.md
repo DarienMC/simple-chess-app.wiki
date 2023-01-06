@@ -94,7 +94,7 @@ There exists two types of castling: king-side and queen-side.
 ## The Bishop
 ![image](https://user-images.githubusercontent.com/18519341/211093151-4b249be2-f158-445b-b145-ea389effb2b8.png)
 
-Figure 5: A white Bishop on d4 with placement options highlighted in blue and capture options highlighted in red to demonstrate a Bishop's general movement rules.
+Figure 5: A white Bishop on d4 with placement options highlighted in blue and capture options highlighted in red to visually demonstrate a Bishop's general movement rules.
 
 ## The Knight
 
