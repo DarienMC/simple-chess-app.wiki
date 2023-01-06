@@ -2,7 +2,7 @@ The goal of this document is to state the core rules of chess in the most concis
 
 Referenced FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023). 
 
-> Note: to distinguish the location of a single piece on a chessboard from the collective configuration of all pieces on a chessboard, we use the term **placement** for the former and **position** to refer to the latter. The change in piece placement from one position to another is referred to as a **move**.
+> Note: to distinguish the location of a single piece on a chessboard from the collective configuration of all pieces on a chessboard, we use the term **placement** for the former and **position** to refer to the latter.
 
 # Overview
 
@@ -54,7 +54,7 @@ On each turn, a player must make a move. To make a move, they **select exactly o
 
 A player's set of **legal moves** is **partitioned** by the **movement of each their pieces** in a given **position** .
 
-A chess piece's **movement** is a piece's **finite set of potential placements and captures** that changes the position such that the same-color king is not exposed to an attack.
+A chess piece's **movement** is a piece's **finite set of potential new placements** that changes the position such that the same-color king is not exposed to an attack.
 
 Pseudocode for calculating a player's set of a legal moves on any given turn is below.
 
@@ -74,22 +74,26 @@ A piece can never be placed onto a square that is occupied by a same-color piece
 
 A piece can never be placed onto a square such that it exposes its same-color king to an immediate check in the subsequent position. 
 
+A piece is said to **travel** to a square when it is placed onto an unoccupied square.
+
+A piece is said to **capture** onto a square when it is placed onto square such that it results in the removal of another piece from the subsequent position.
+
 A piece can only capture opposite-color pieces in any given position. 
 
-A piece gets captured is immediately removed from the chessboard in the subsequent position.
+A piece that gets captured is immediately removed from the chessboard in the subsequent position.
 
-Each piece class has a unique range of **placement** and **capture** rules.
+Each piece class has a unique set of **travel** and **capture** rules.
 
 ## The King
-The King may be placed exactly one square away from its current placement in any direction (horizontally, vertically, diagonally) unless a piece intervenes. 
+The King may travel to exactly one square away from its current placement in any direction (horizontally, vertically, diagonally) unless a piece intervenes in the position. 
 
-The King may capture an opposite-color piece exactly one square away from its current placement in any direction (horizontally, vertically, diagonally). 
+The King may capture any intervening opposite-color piece. 
 
 Upon capturing a piece, the King is placed on the square the captured piece occupied in the subsequent position.
 
 ![image](https://user-images.githubusercontent.com/18519341/211101447-e246e5d5-a60b-4bb7-8cb6-150feb2f33cc.png)
 
-Figure 3: A white King on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a King's general movement options. Note how the white King cannot be placed on c5 because that would expose itself to an attack by the black Bishop on f8 in the subsequent position. Note how the white King cannot capture on e3 because that would expose itself to an attack by the black Rook on e4 in the subsequent position. 
+Figure 3: A white King on d4 with travel options highlighted in blue and capture options highlighted in orange to visually demonstrate a King's general movement options. Note how the white King cannot travel to c5 because that would expose itself to an attack by the black Bishop on f8 in the subsequent position. Note how the white King cannot capture on e3 because that would expose itself to an attack by the black Rook on e4 in the subsequent position. 
 
 ### Castling
 Castling involves the movement of two pieces on one turn: a King and a Rook.
@@ -100,7 +104,7 @@ There exists two types of castling: king-side and queen-side.
 #### Queen-side Castling
 
 ## The Queen
-The Queen may be placed onto any square away from its current placement in any continuous direction (horizontally, vertically, diagonally) unless another piece intervenes. 
+The Queen may travel to any square away from its current placement in any continuous direction (horizontally, vertically, diagonally) unless a piece intervenes in the position. 
 
 The Queen may capture any intervening opposite-color piece. 
 
@@ -111,7 +115,7 @@ Upon capturing a piece, the Queen is placed on the square the captured piece occ
 Figure 4: A white Queen on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Queen's general movement options.
 
 ## The Bishop
-The Bishop may be placed onto any square away from its current placement in any continuous diagonal direction unless another piece intervenes. 
+The Bishop may travel to any square away from its current placement in any continuous diagonal direction unless a piece intervenes in the position. 
 
 The Bishop may capture any intervening opposite-color piece.
 
@@ -127,7 +131,7 @@ Figure 5: A white Bishop on d4 with placement options highlighted in blue and ca
 Figure 6: A white Knight on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Knight's general movement options.
 
 ## The Rook
-The Rook may be placed onto any square away from its current placement in any continuous horizontal or vertical direction unless another piece intervenes. 
+The Rook may travel to any square away from its current placement in any continuous horizontal or vertical direction unless a piece intervenes in the position. 
 
 The Rook may capture any intervening opposite-color piece.
 
@@ -138,23 +142,25 @@ Upon capturing a piece, the Rook is placed on the square the captured piece occu
 Figure 7: A white Rook on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Rook's general movement options.
 
 ## The Pawn
-The Pawn may only be placed onto squares in front of it.
+The Pawn may only travel to squares in front of it.
 
-The pawn may be placed exactly one square away from its current placement in front of it, so long as no other piece intervenes.
+The pawn may travel to exactly one square away from its current placement in front of it, so long as no piece intervenes.
 
-Only on its first move, the pawn may be placed exactly two squares away from its current placement in front of it, so long as no other piece intervenes.
+Only on its first move, the pawn may be placed exactly two squares away from its current placement in front of it, so long as no other piece intervenes. However, this may leave the pawn vulnerable to an **en passant** capture in the subsequent position.
 
-A pawn may capture an opposite-color piece occupying one square diagonally in front of it.
+A pawn may normally capture an opposite-color piece occupying one square diagonally in front of it.
 
-Upon capturing a piece, the Pawn is placed on the square the captured piece occupied in the subsequent position, unless they performed a special en passant capture.
+Upon normally capturing a piece, the Pawn is placed on the square the captured piece occupied in the subsequent position.
 
 ### Promotion
 Upon being placed onto a square along the opponent's back rank, a pawn must be exchanged for either a new same-color Queen, Rook, Knight, or Bishop.
 
 ### En Passant
-A pawn may capture an opposite-color pawn on the same rank and adjacent file that has just advanced by two squares. Essentially, we temporarily allow pawns to capture opposite-color pawns that would have given the opportunity had they advanced by only one square. 
+A pawn may capture an opposite-color pawn by en passant on the same rank and adjacent file that has just advanced by two squares. Essentially, we temporarily allow pawns to capture opposite-color pawns that would have given the opportunity had they advanced by only one square. 
 
 You may think of this as a pawn casting a "**shadow**" onto one square behind itself that can be only be exploited by opposite-color pawns and only exists during the turn following its 2-square movement. The capture of this shadow by an opposite-color pawn leads to the pawn's capture.
+
+Upon capturing a pawn by en passant, the pawn is placed on the square behind the captured pawn in the subsequent position.
 
 # Notation System
 The **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) records the **sequence of moves** played during any given standard game of chess. Many existing chess games have been recorded using this notation system. Given a sequence of moves and the fact that the **initial position** and **turn order** is always the same, we can "walk" through the **sequence of positions for each player** to **interpret** and **analyze** a chess game recorded using this system.
