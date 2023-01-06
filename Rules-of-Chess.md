@@ -105,6 +105,9 @@ Figure 4: A white Queen on d4 with placement options highlighted in blue and cap
 Figure 5: A white Bishop on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Bishop's general movement options.
 
 ## The Knight
+![image](https://user-images.githubusercontent.com/18519341/211103449-417fce25-6511-406f-a49d-13473813425a.png)
+
+Figure 5: A white Knight on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Knight's general movement options.
 
 ## The Rook
 
