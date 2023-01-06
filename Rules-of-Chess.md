@@ -6,7 +6,7 @@ Referenced FIDE's basic rules of play as outlined in their handbook [here](https
 
 # Overview
 
-Chess is an abstract strategy board game where **two competing players** take **alternating turns** to **place or capture pieces** over a **chessboard**. 
+Chess is an abstract strategy board game where **two competing players** take **alternating turns** to **place their pieces** over a **chessboard**. 
 
 The player assigned to **White** controls the **set of white pieces**. The player assigned to **Black** controls the **set of black pieces**. 
 
