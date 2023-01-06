@@ -101,7 +101,7 @@ Upon occupying a square along the opponent's back rank, a pawn must be exchanged
 ### En Passant
 A pawn may capture an opposite-color pawn on the same rank and adjacent file that has just advanced by two squares. Essentially, we temporarily allow pawns to capture opposite-color pawns that would have given the opportunity had they advanced by only one square. 
 
-You may think of this as a pawn leaving a transitory "**shadow**" of itself that can be exploited by opposite-color pawns. This shadow only exists during the turn following its 2-square. The capture of this shadow by an opposite-color pawn leads to the pawn's capture.
+You may think of this as a pawn leaving a transitory "**shadow**" of itself that can be exploited by opposite-color pawns. This shadow only exists during the turn following its 2-square movement. The capture of this shadow by an opposite-color pawn leads to the pawn's capture.
 
 # Notation
 We want to make use of the **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) to have our program write down the moves being played as the game goes on. This would allow us to record and analyze our games in the future.
