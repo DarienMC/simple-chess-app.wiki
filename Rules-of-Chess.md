@@ -46,7 +46,7 @@ When the opponent is **in check**, their moves are **strictly limited** to legal
 A player cannot make a move such that it **exposes** its own king to an immediate check.
 
 # Legal Moves
-On each turn, a player has a finite set of legal moves determined by the chessboard's position on their turn.
+On each turn, a player has a finite set of legal moves determined by their assigned role in the game and the chessboard's position on their turn.
 
 Pseudocode for calculating the set of legal moves below.
 
