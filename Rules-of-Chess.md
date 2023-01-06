@@ -2,11 +2,11 @@ The goal of this document is to state the core rules of chess in the most concis
 
 Referenced FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023). 
 
-> Note: to distinguish the location of a single piece on a chessboard from the collective configuration of all pieces on a chessboard, we use the term **placement** for the former and **position** to refer to the latter. The change from one position to another decided on one's turn is referred to as a **move**.
+> Note: to distinguish the location of a single piece on a chessboard from the collective configuration of all pieces on a chessboard, we use the term **placement** for the former and **position** to refer to the latter. The change in piece placement from one position to another is referred to as a **move**.
 
 # Overview
 
-Chess is an abstract strategy board game where **two competing players** take **alternating turns** to **move their pieces** over a **chessboard**. 
+Chess is an abstract strategy board game where **two competing players** take **alternating turns** to **make a move** by **placing pieces onto squares** over a **chessboard**. 
 
 The assignment of player **roles** is made **arbitrarily** before a game begins. 
 
@@ -118,7 +118,7 @@ A pawn may capture an opposite-color pawn on the same rank and adjacent file tha
 You may think of this as a pawn casting a "**shadow**" onto one square behind itself that can be only be exploited by opposite-color pawns and only exists during the turn following its 2-square movement. The capture of this shadow by an opposite-color pawn leads to the pawn's capture.
 
 # Notation System
-The **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) records the **sequence of moves** played during any given standard game of chess. Many existing chess games have been recorded, interpreted, and analyzed using this notation system.
+The **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) records the **sequence of moves** played during any given standard game of chess. Many existing chess games have been recorded using this notation system. We can interpret and analyze chess games using this system given that we know the **initial position** and **turn order** is always the same.
 
 # Rating System
 The **ELO Rating System** as described [here](https://www.chess.com/terms/elo-rating-chess) attributes an **ELO rating** to measure a chess player's relative skill. Once a **rated** game of chess ends, the winning player takes some points from their opponent's rating and adds it to their own. ELO ratings may be used to predict the outcome of a chess game between two rated players.
