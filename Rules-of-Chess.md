@@ -99,7 +99,7 @@ A pawn may capture a opposite-color piece occupying one square diagonally in fro
 Upon occupying a square along the opponent's back rank, a pawn must be exchanged for either a new same-color Queen, Rook, Knight, or Bishop.
 
 ### En Passant
-A pawn may capture a opposite-color pawn on the same rank and adjacent file that has just advanced by two squares. Essentially, we allow opposite-color pawns to be captured by pawns if the opportunity to do were to be present had they have advanced by only one square. You may think of this as a pawn leaving a transitory "**shadow**" of itself that can be exploited by opposite-color pawns. This shadow only exists during the turn following 2-square its movement.
+A pawn may capture an opposite-color pawn on the same rank and adjacent file that has just advanced by two squares. Essentially, we allow opposite-color pawns to be captured by pawns if the opportunity to do were to be present had they have advanced by only one square. You may think of this as a pawn leaving a transitory "**shadow**" of itself that can be exploited by opposite-color pawns. This shadow only exists during the turn following 2-square its movement.
 
 # Notation
 We want to make use of the **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) to have our program write down the moves being played as the game goes on. This would allow us to record and analyze our games in the future.
