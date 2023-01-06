@@ -85,7 +85,7 @@ The King may move or capture exactly one square away from its current placement 
 
 ![image](https://user-images.githubusercontent.com/18519341/211101447-e246e5d5-a60b-4bb7-8cb6-150feb2f33cc.png)
 
-Figure 3: A white King on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a King's general movement rules. Note how the white King cannot be placed on c5 because that would expose itself to an attack by the black Bishop on f8 in the follow-up position. Note how the white King cannot capture on e3 because that would expose itself to an attack by the black Rook on e4 in the follow-up position. 
+Figure 3: A white King on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a King's general movement options. Note how the white King cannot be placed on c5 because that would expose itself to an attack by the black Bishop on f8 in the follow-up position. Note how the white King cannot capture on e3 because that would expose itself to an attack by the black Rook on e4 in the follow-up position. 
 ### Castling
 Castling involves the movement of two pieces on one turn: a King and a Rook.
 
@@ -95,11 +95,14 @@ There exists two types of castling: king-side and queen-side.
 #### Queen-side Castling
 
 ## The Queen
+![image](https://user-images.githubusercontent.com/18519341/211102760-876046ad-9e32-4660-9f7a-335940d1d7cb.png)
+
+Figure 4: A white Queen on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Queen's general movement options.
 
 ## The Bishop
 ![image](https://user-images.githubusercontent.com/18519341/211096438-bd9839c6-de4c-486b-918c-901cec4b4316.png)
 
-Figure 5: A white Bishop on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Bishop's general movement rules.
+Figure 5: A white Bishop on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Bishop's general movement options.
 
 ## The Knight
 
