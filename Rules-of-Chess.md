@@ -50,11 +50,11 @@ When the opponent is **in check**, their moves are **strictly limited** to legal
 A player cannot make a move such that it **exposes** its own king to an immediate check in the follow-up position.
 
 # Legal Moves
-> Note: A chess piece's **movement** is a piece's **finite set of potential moves** it provides to a player to change the position, while a player's **move** is their committed selection from their **finite set of legal moves** to change the position.
-
 On each turn, a player must make a move. To make a move, they **select exactly one move** from a **finite set of legal moves** determined by their **assigned role** and the **position** on their turn. 
 
-One could say that a player's set of **legal moves** in any given **position** is **partitioned** by the **movement of each their pieces**.
+A player's set of **legal moves** is **partitioned** by the **movement of each their pieces** in a given **position** .
+
+A chess piece's **movement** is a piece's **finite set of potential placements and captures** that changes the position such that the same-color king is not exposed to an attack.
 
 Pseudocode for calculating a player's set of a legal moves on any given turn is below.
 
