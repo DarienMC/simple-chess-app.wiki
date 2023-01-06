@@ -95,7 +95,7 @@ There exists two types of castling: king-side and queen-side.
 #### Queen-side Castling
 
 ## The Queen
-![image](https://user-images.githubusercontent.com/18519341/211102760-876046ad-9e32-4660-9f7a-335940d1d7cb.png)
+![image](https://user-images.githubusercontent.com/18519341/211104180-3af77aa4-b917-4c48-b947-f81d473a24ec.png)
 
 Figure 4: A white Queen on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Queen's general movement options.
 
@@ -110,6 +110,9 @@ Figure 5: A white Bishop on d4 with placement options highlighted in blue and ca
 Figure 5: A white Knight on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Knight's general movement options.
 
 ## The Rook
+![image](https://user-images.githubusercontent.com/18519341/211104043-62261344-d4c0-4520-a7e6-659ab2b561ca.png)
+
+Figure 6: A white Rook on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Rook's general movement options.
 
 ## The Pawn
 Only on its first move, a pawn may move up to two squares in front of it, so long as no other piece is occupying or intervening them.
