@@ -62,7 +62,7 @@ calculateLegalMoves(position, turnColor):
   for each piece in position.pieces:
     if piece.color equals turnColor then 
       legalMoves.add(position.calculateLegalMovement(piece))
-  return legalMoves;
+  return legalMoves
 ```
 
 ## General Piece Movement Rules
