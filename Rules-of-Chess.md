@@ -118,7 +118,7 @@ A pawn may capture an opposite-color pawn on the same rank and adjacent file tha
 You may think of this as a pawn casting a "**shadow**" onto one square behind itself that can be only be exploited by opposite-color pawns and only exists during the turn following its 2-square movement. The capture of this shadow by an opposite-color pawn leads to the pawn's capture.
 
 # Notation System
-The **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) records the **sequence of moves** played during any given standard game of chess. Many existing chess games have been recorded using this notation system. We can interpret and analyze chess games using this system given that we know the **initial position** and **turn order** is always the same.
+The **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) records the **sequence of moves** played during any given standard game of chess. Many existing chess games have been recorded using this notation system. Given a sequence of moves and the fact that the **initial position** and **turn order** is always the same, we can "walk" through the **sequence of positions for each player** to **interpret** and **analyze** a chess game recorded using this system.
 
 # Rating System
 The **ELO Rating System** as described [here](https://www.chess.com/terms/elo-rating-chess) attributes an **ELO rating** to measure a chess player's relative skill. Once a **rated** game of chess ends, the winning player takes some points from their opponent's rating and adds it to their own. ELO ratings may be used to predict the outcome of a chess game between two rated players.
