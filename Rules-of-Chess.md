@@ -2,7 +2,7 @@ The goal of this document is to state the core rules of chess in the most concis
 
 Referenced FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023). 
 
-> Note: to distinguish the position of a single piece from the collective position of all pieces, we use the term configuration to refer to the latter. 
+> Note: to distinguish the location of a single piece on a chessboard from the collective configuration of all pieces on a chessboard, we use the term **placement** for the former and **position** to refer to the latter. 
 
 # Overview
 
@@ -19,13 +19,13 @@ A **draw** occurs when a **stalemate**, a **threefold repetition**, a **dead pos
 ## Chessboard Setup
 ![image](https://user-images.githubusercontent.com/18519341/210668055-bd2c9b1a-94af-402c-935d-1cabc171e1ec.png)
 
-Figure 1: The initial chessboard configuration for a standard game of chess.
+Figure 1: The initial chessboard position for a standard game of chess.
 
-A chessboard's initial setup (Fig. 1) is always the same. It is an **8x8 grid** where the rows are referred to as **ranks (1-8)** and the columns are referred to as **files (a-h)** with a set of **white pieces** and **black pieces** occupying specific squares. 
+A chessboard's initial position for a standard game of chess (Fig. 1) is always the same. It is an **8x8 grid** where the rows are referred to as **ranks (1-8)** and the columns are referred to as **files (a-h)** with a set of **white pieces** and **black pieces** occupying specific squares. 
 
-The set of white pieces and the set of black pieces have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙. 
+The set of white pieces and the set of black pieces have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙.
 
-Moreover, the grid contains an equal number (32) of alternating **light squares** and **dark squares**.
+Moreover, the grid contains an equal number (32) of alternating **light squares** and **dark squares**. Note that square **a1** is always a dark square.
 
 ## Taking Turns
 **White always moves first**. **Black** moves afterwards. 
@@ -39,14 +39,14 @@ If they do not have any legal moves, then the game ends in either a win for thei
 Figure 2: The expected high-level flow of a typical chess game
 
 ## Checks
-A **check** condition occurs when a player moves a piece to a square such that it exposes an attack to the opponent's king. 
+A **check** condition occurs when a player moves a piece onto a square such that it exposes an attack to the opponent's king. 
 
-When a player is **in check**, their options are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then their opponent wins by **checkmate**.
+When the opponent is **in check**, their options are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then the player wins by **checkmate**.
 
-A piece cannot move such that it **exposes** its own king to an immediate check.
+A player cannot move a piece such that it **exposes** its own king to an immediate check.
 
 # Legal Moves
-On each turn, a player has a finite set of legal moves determined by the chessboard configuration on their turn.
+On each turn, a player has a finite set of legal moves determined by the chessboard position on their turn.
 
 Pseudocode for calculating the set of legal moves below.
 
@@ -62,7 +62,7 @@ calculateAllLegalMoves(pieces, chessboard) {
 
 ## General Piece Movement
 
-A piece can only ever occupy one square in any given chessboard configuration.
+A piece can only ever occupy one square in any given chessboard position.
 
 A piece can be moved onto a square currently occupied by an opposite-color piece, resulting in the capture of an opponent's piece. 
 
@@ -75,7 +75,7 @@ A piece cannot be moved onto any square such it exposes its same-color king to a
 Each piece class has a set of unique movement and capture options.
 
 ## The King
-The King may move or capture exactly one square away from its current position in any direction (horizontally, vertically, diagonally). 
+The King may move or capture exactly one square away from its current placement in any direction (horizontally, vertically, diagonally). 
 
 ### Castling
 There exists two types of castling: king-side (O-O) and queen-side (O-O-O).
@@ -99,7 +99,7 @@ A pawn may capture a opposite-color piece occupying one square diagonally in fro
 Upon occupying a square along the opponent's back rank, a pawn must be exchanged for either a new same-color Queen, Rook, Knight, or Bishop.
 
 ### En Passant
-A pawn may capture a opposite-color pawn on the same rank and adjacent file that has just advanced by two squares. Essentially, we allow opposite-color pawns to be captured by pawns if the opportunity to do were to be present had they have advanced by only one square.
+A pawn may capture a opposite-color pawn on the same rank and adjacent file that has just advanced by two squares. Essentially, we allow opposite-color pawns to be captured by pawns if the opportunity to do were to be present had they have advanced by only one square. You may think of this as a pawn leaving a transitory "**shadow**" of itself that can be exploited by opposite-color pawns. This shadow only exists during the turn following 2-square its movement.
 
 # Notation
 We want to make use of the **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) to have our program write down the moves being played as the game goes on. This would allow us to record and analyze our games in the future.
