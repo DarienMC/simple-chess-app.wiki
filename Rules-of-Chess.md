@@ -2,7 +2,7 @@ The goal of this document is to state the core rules of chess in the most concis
 
 Referenced FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023). 
 
-> Note: to distinguish the location of a single piece on a chessboard from the collective configuration of all pieces on a chessboard, we use the term **placement** for the former and **position** to refer to the latter.
+> Note: to distinguish the location of a single piece on a chessboard from a configuration of pieces on a chessboard, we use the term **placement** for the former and **position** to refer to the latter.
 
 # Overview
 
