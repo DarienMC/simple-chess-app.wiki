@@ -63,7 +63,7 @@ calculateAllLegalMoves(position, turnColor)
   for each piece in position
   {
     if (piece.color == turnColor) { 
-      legalMoves.add(piece.calculateLegalMoves(position));
+      legalMoves.add(position.calculateLegalMoves(piece));
     }
   }
   return legalMoves;
