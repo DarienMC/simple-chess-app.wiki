@@ -107,4 +107,4 @@ You may think of this as a pawn leaving a transitory "**shadow**" of itself that
 The **Algebraic Notation** as described [here](https://www.chess.com/article/view/chess-notation) records the **sequence of moves** played during any given standard game of chess. Many existing chess games have been recorded, interpreted, and analyzed using this notation system.
 
 # Rating System
-The **ELO Rating System** as describe [here](https://www.chess.com/terms/elo-rating-chess) attributes an **ELO rating** to measure a chess player's relative skill. Once a **rated** game of chess ends, the winning player takes some points from their opponent's rating and adds it to their own. ELO ratings may be used to predict the outcome of a chess game between two rated players.
+The **ELO Rating System** as described [here](https://www.chess.com/terms/elo-rating-chess) attributes an **ELO rating** to measure a chess player's relative skill. Once a **rated** game of chess ends, the winning player takes some points from their opponent's rating and adds it to their own. ELO ratings may be used to predict the outcome of a chess game between two rated players.
