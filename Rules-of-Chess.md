@@ -8,9 +8,9 @@ Referenced FIDE's basic rules of play as outlined in their handbook [here](https
 
 Chess is an abstract strategy board game where **two competing players** take **alternating turns** to **place or capture pieces** over a **chessboard**. 
 
-The assignment of player **roles** is made **arbitrarily** before a game begins. 
-
 The player assigned to **White** controls the **set of white pieces**. The player assigned to **Black** controls the **set of black pieces**. 
+
+The assignment of player **roles** is made **arbitrarily** before a game begins. 
 
 A player **wins** a chess game if they **checkmate** their opponent's king or if their opponent **resigns**. Optionally, a player wins a chess game that incorporates time controls if their opponent's **timer runs out**. 
 
