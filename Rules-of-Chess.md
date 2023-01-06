@@ -57,17 +57,12 @@ One could say that a player's set of **legal moves** in any given **position** i
 Pseudocode for calculating a player's set of a legal moves on any given turn is below.
 
 ```
-calculateAllLegalMoves(position, turnColor)
-{
-  List legalMoves;  // empty
-  for each piece in position
-  {
-    if (piece.color == turnColor) { 
-      legalMoves.add(position.calculateLegalMoves(piece));
-    }
-  }
+calculateLegalMoves(position, turnColor):
+  Empty List legalMoves
+  for each piece in position.pieces:
+    if piece.color equals turnColor then 
+      legalMoves.add(position.calculateLegalMovement(piece))
   return legalMoves;
-}
 ```
 
 ## General Piece Movement Rules
