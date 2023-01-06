@@ -83,10 +83,9 @@ Each piece class has a set of unique movement and capture options.
 ## The King
 The King may move or capture exactly one square away from its current placement in any direction (horizontally, vertically, diagonally). 
 
-![image](https://user-images.githubusercontent.com/18519341/211098559-e2e757a7-98af-4a39-8348-f692e7fed372.png)
+![image](https://user-images.githubusercontent.com/18519341/211101447-e246e5d5-a60b-4bb7-8cb6-150feb2f33cc.png)
 
-Figure 3: A white King on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a King's general movement rules. Note how the white King cannot be placed on e3 because that would expose itself to an attack by the black Rook on e4 in the follow-up position. Note how the white King cannot capture on c5 because that would expose itself to an attack by the black Bishop on f8 in the follow-up position. 
-
+Figure 3: A white King on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a King's general movement rules. Note how the white King cannot be placed on c5 because that would expose itself to an attack by the black Bishop on f8 in the follow-up position. Note how the white King cannot capture on e3 because that would expose itself to an attack by the black Rook on e4 in the follow-up position. 
 ### Castling
 Castling involves the movement of two pieces on one turn: a King and a Rook.
 
