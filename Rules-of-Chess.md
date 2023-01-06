@@ -1,4 +1,4 @@
-The goal of this document is to state the core rules of chess in the most concise language possible such that noun analysis may be used to design application's model.
+The goal of this document is to state the core rules of chess in the most concise language possible such that noun analysis may be used to design our application's model.
 
 Referenced FIDE's basic rules of play as outlined in their handbook [here](https://handbook.fide.com/chapter/E012023). 
 
