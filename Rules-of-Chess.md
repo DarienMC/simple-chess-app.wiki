@@ -107,12 +107,12 @@ Figure 5: A white Bishop on d4 with placement options highlighted in blue and ca
 ## The Knight
 ![image](https://user-images.githubusercontent.com/18519341/211103449-417fce25-6511-406f-a49d-13473813425a.png)
 
-Figure 5: A white Knight on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Knight's general movement options.
+Figure 6: A white Knight on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Knight's general movement options.
 
 ## The Rook
 ![image](https://user-images.githubusercontent.com/18519341/211104043-62261344-d4c0-4520-a7e6-659ab2b561ca.png)
 
-Figure 6: A white Rook on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Rook's general movement options.
+Figure 7: A white Rook on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Rook's general movement options.
 
 ## The Pawn
 Only on its first move, a pawn may move up to two squares in front of it, so long as no other piece is occupying or intervening them.
