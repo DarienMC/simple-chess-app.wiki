@@ -6,9 +6,9 @@ Referenced FIDE's basic rules of play as outlined in their handbook [here](https
 
 # Overview
 
-Chess is an abstract strategy board game where **two competing players** take **alternating turns** to **place their pieces** over a **chessboard**. 
+Chess is an abstract strategy board game where **two competing players** take **alternating turns** to **move their pieces** over a **chessboard**. 
 
-The player assigned to **White** controls the **set of white pieces**. The player assigned to **Black** controls the **set of black pieces**. 
+The player assigned to **White** can only move the **set of white pieces**. The player assigned to **Black** can only move the **set of black pieces**. 
 
 The assignment of player **roles** is made **arbitrarily** before a game begins. 
 
@@ -30,11 +30,9 @@ The set of white pieces and the set of black pieces have equal material: 1 **Kin
 Moreover, the chessboard contains an equal number of alternating **light squares** and **dark squares**. Note that square **a1** is always a dark square.
 
 ## Taking Turns
-**White always moves first**. **Black** moves afterwards. 
+**White is always first**. 
 
-When it is a player's turn, they **must choose one legal move** that **alters the position**. 
-
-This involves a **change in placement** of at least **one of their pieces onto a square they are not currently occupying**. 
+When it is a player's turn, they must **make one legal move**. 
 
 If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
 
@@ -50,9 +48,13 @@ When the opponent is **in check**, their moves are **strictly limited** to legal
 A player cannot make a move such that it **exposes** its own king to an immediate check in the subsequent position.
 
 # Legal Moves
-On each turn, a player must make a move. To make a move, they **select exactly one move** from a **finite set of legal moves** determined by their **assigned role** and the **position** on their turn. 
+A move must always **alter the subsequent position** of the chessboard. 
 
-A player's set of **legal moves** is **partitioned** by the **movement of each their pieces** in a given **position** .
+A move must always involve a **change in placement** of at least **one piece onto a square they are not currently occupying**.  
+
+A move **never violates the movement rules of any individual piece**. 
+
+A player's **set of legal moves** is **partitioned** by the **movement of each their pieces** in a given **position** .
 
 A chess piece's **movement** is a piece's **finite set of potential new placements** that changes the position such that the same-color king is not exposed to an attack.
 
