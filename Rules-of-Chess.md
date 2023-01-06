@@ -48,8 +48,6 @@ A piece cannot move such that it **exposes** its own king to an immediate check.
 # Legal Moves
 On each turn, a player has a finite set of legal moves determined by the configuration of all pieces on the chessboard on their turn.
 
-> Be sure to replace what's below with a flowchart instead
-
 Pseudocode for calculating the set of legal moves below.
 
 ```
@@ -70,7 +68,7 @@ A piece can be moved onto a square currently occupied by an opposite-color piece
 
 A piece that is captured is removed from the chessboard.
 
-A piece cannot be moved onto a square currently occupied by another same-color piece.
+A piece cannot be moved onto a square currently occupied by a same-color piece.
 
 A piece cannot be moved onto any square such it exposes its same-color king to an immediate check. 
 
