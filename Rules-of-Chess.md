@@ -114,7 +114,7 @@ At any other time, a pawn may only move one square directly in front of it, so l
 A pawn may capture a opposite-color piece occupying one square diagonally in front of it.
 
 ### Promotion
-Upon occupying a square along the opponent's back rank, a pawn must be exchanged for either a new same-color Queen, Rook, Knight, or Bishop.
+Upon being placed onto a square along the opponent's back rank, a pawn must be exchanged for either a new same-color Queen, Rook, Knight, or Bishop.
 
 ### En Passant
 A pawn may capture an opposite-color pawn on the same rank and adjacent file that has just advanced by two squares. Essentially, we temporarily allow pawns to capture opposite-color pawns that would have given the opportunity had they advanced by only one square. 
