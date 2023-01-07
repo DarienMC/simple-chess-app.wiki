@@ -8,9 +8,9 @@ Referenced FIDE's basic rules of play as outlined in their handbook [here](https
 
 Chess is an abstract strategy game where **two competing players** take **alternating turns** to **move pieces** over a **chessboard**. 
 
-The player assigned to **White** can only move the **set of white pieces**. 
+The player assigned to **White** can only move the set of **white pieces** on the chessboard. 
 
-The player assigned to **Black** can only move the **set of black pieces**. 
+The player assigned to **Black** can only move the set of **black pieces** on the chessboard. 
 
 The assignment of player **roles** is made **arbitrarily** before a game begins. 
 
