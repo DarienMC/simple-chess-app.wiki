@@ -35,7 +35,7 @@ A piece is a resource a player can move on their turn.
 
 A piece's **placement** is the square it occupies on the chessboard.
 
-A **position** is a configuration of all pieces that occupy a square on the chessboard on a given turn.
+A **position** is a unique configuration of all pieces that occupy a square on the chessboard.
 
 A chess game could be interpreted as a **sequence of positions over time**.
 
