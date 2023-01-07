@@ -114,7 +114,7 @@ Upon capturing a piece, a Queen is placed on the square the captured piece occup
 
 ![image](https://user-images.githubusercontent.com/18519341/211104180-3af77aa4-b917-4c48-b947-f81d473a24ec.png)
 
-Figure 4: A white Queen on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Queen's general movement options.
+Figure 4: A white Queen on d4 with travel options highlighted in blue and capture options highlighted in orange to visually demonstrate a Queen's general movement options.
 
 ## The Bishop
 A Bishop may travel to any square away from its current placement in any continuous diagonal direction unless a piece intervenes in the position. 
@@ -127,7 +127,7 @@ Upon capturing a piece, a Bishop is placed on the square the captured piece occu
 
 ![image](https://user-images.githubusercontent.com/18519341/211096438-bd9839c6-de4c-486b-918c-901cec4b4316.png)
 
-Figure 5: A white Bishop on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Bishop's general movement options.
+Figure 5: A white Bishop on d4 with travel options highlighted in blue and capture options highlighted in orange to visually demonstrate a Bishop's general movement options.
 
 ## The Knight
 A Knight may travel to any square that is exactly at an L-distance away from its current placement unless a piece intervenes in the position. We're defining this L-distance kinda terribly at this time. 
@@ -138,7 +138,7 @@ Upon capturing a piece, a Knight is placed on the square the captured piece occu
 
 ![image](https://user-images.githubusercontent.com/18519341/211103449-417fce25-6511-406f-a49d-13473813425a.png)
 
-Figure 6: A white Knight on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Knight's general movement options.
+Figure 6: A white Knight on d4 with travel options highlighted in blue and capture options highlighted in orange to visually demonstrate a Knight's general movement options.
 
 ## The Rook
 A Rook may travel to any square away from its current placement in any continuous horizontal or vertical direction unless a piece intervenes in the position. 
@@ -151,7 +151,7 @@ Upon capturing a piece, a Rook is placed on the square the captured piece occupi
 
 ![image](https://user-images.githubusercontent.com/18519341/211104043-62261344-d4c0-4520-a7e6-659ab2b561ca.png)
 
-Figure 7: A white Rook on d4 with placement options highlighted in blue and capture options highlighted in orange to visually demonstrate a Rook's general movement options.
+Figure 7: A white Rook on d4 with travel options highlighted in blue and capture options highlighted in orange to visually demonstrate a Rook's general movement options.
 
 ## The Pawn
 A Pawn may only travel to squares in front of it.
@@ -163,6 +163,10 @@ Only on its first move, a Pawn may be placed exactly two squares away from its c
 A Pawn may normally capture an opposite-color piece occupying one square diagonally in front of it.
 
 Upon normally capturing a piece, a Pawn is placed on the square the captured piece occupied in the subsequent position.
+
+![image](https://user-images.githubusercontent.com/18519341/211121120-554d3683-cd2a-405f-a9ee-fa15e52353fb.png)
+
+Figure 7: A white Pawn on c2 with travel options highlighted in blue and capture options highlighted in orange to visually demonstrate a Rook's general movement options.
 
 ### Promotion
 Upon being placed onto a square along the opponent's back rank, a Pawn must be exchanged for either a new same-color Queen, Rook, Knight, or Bishop before the next turn.
