@@ -92,7 +92,7 @@ A piece can only capture opposite-color pieces in any given position.
 
 A piece that gets captured is immediately removed from the chessboard in the subsequent position.
 
-Each piece class has a unique set of **travel** and **capture** rules.
+Each piece class has a unique set of movement rules on top of this.
 
 ## The King
 A King may travel to exactly one square away from its current placement in any direction (horizontally, vertically, diagonally) unless a piece intervenes in the position. 
