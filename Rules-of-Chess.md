@@ -36,42 +36,42 @@ Moreover, the chessboard contains an equal number of alternating **light squares
 ## Taking Turns
 **White is always first**. 
 
-When it is a player's turn, they must **make one legal move**. 
+A player must **make one legal move** on their turn. 
 
-If they do not have any legal moves, then the game ends in either a win for their opponent or a stalemate.
+If a player does **not have any legal moves**, then the game **ends** in either a win for their opponent or a stalemate.
 
 ![chess_game_flow drawio](https://user-images.githubusercontent.com/18519341/210721851-998aaf79-3089-48c0-a77d-ae914200d673.png)
 
 Figure 2: The expected high-level flow of a typical chess game
 
 ## Checks
-A **check** condition occurs when a player makes a move such that it exposes an attack to the opponent's king. 
+A **check** condition occurs when a player makes a move such that it exposes an attack on the opponent's king. 
 
 When the opponent is **in check**, their moves are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then the player wins by **checkmate**.
 
-A player cannot make a move such that it **exposes** its own king to an immediate check in the subsequent position.
+A player shall never make a move such that it **exposes** their own king to an immediate check in the subsequent position.
 
 # Legal Moves
-A move must always **alter the subsequent position** of the chessboard. 
+A move is a **change in placement** of at least **one piece**.  
 
-A move must always involve a **change in placement** of at least **one piece**.  
+A move must **alter the subsequent position** of the chessboard. 
 
-A move **never violates the movement rules of any individual piece**. 
+A move shall never **violate the movement rules of the moved piece**. 
 
-A player's **set of legal moves** is **partitioned** by the **possible movement of each their pieces** in a given **position**.
+A player's **set of legal moves** in any given position is **partitioned** by the **possible movement options of each of their pieces**.
 
 Pseudocode for calculating a player's set of a legal moves on any given turn is below.
 
 ```
-calculateLegalMoves(position, turnColor):
+calculateLegalMoves(position, color):
   Empty List legalMoves
   for each piece in position.pieces:
-    if piece.color equals turnColor then 
-      legalMoves.add(position.calculateLegalMovement(piece))
+    if piece.color equals color then 
+      legalMoves.add(position.calculateLegalMovementOptions(piece))
   return legalMoves
 ```
 
-## General Piece Movement Rules
+## Piece Movement Options
 A piece can only occupy up to one square in any given position.
 
 A piece can never be placed onto a square that is currently occupied by a same-color piece in any subsequent position.
