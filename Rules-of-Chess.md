@@ -60,7 +60,7 @@ A move shall never **violate the movement rules of the moved piece**.
 
 A player's **set of legal moves** in any given position is **partitioned** by the **possible movement options of each of their pieces**.
 
-Pseudocode for calculating a player's set of a legal moves on any given turn is below.
+Pseudocode for calculating a player's set of a legal moves in any given position is below.
 
 ```
 calculateLegalMoves(position, color):
