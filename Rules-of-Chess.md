@@ -53,7 +53,7 @@ Figure 2: The expected high-level flow of a typical chess game
 ## Checks
 A **check** condition is in effect once a player makes a move such that it exposes an attack on the opponent's king. 
 
-When the opponent is **in check**, their moves are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then the player wins by **checkmate**.
+When a player is **in check**, their moves are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then their opponent wins by **checkmate**.
 
 A player shall never make a move such that it **exposes** their own king to an immediate check in the subsequent position.
 
