@@ -12,11 +12,11 @@ The player assigned to **White** can only move the set of **white pieces** on th
 
 The player assigned to **Black** can only move the set of **black pieces** on the chessboard. 
 
-The assignment of player **roles** is made **arbitrarily** before a game begins. 
+The assignment of player **roles** is made **arbitrarily** before a **game** begins. 
 
 A player **wins** a chess game if they **checkmate** their opponent's king or if their opponent **resigns**. 
 
-A player may also **win** a chess game that incorporates time controls if their opponent's **timer runs out**. 
+A player may also win a chess game that incorporates time controls if their opponent's **timer runs out**. 
 
 A **draw** occurs when a **stalemate**, a **threefold repetition**, a **dead position**, or a **draw agreement** is reached. 
 
@@ -25,46 +25,50 @@ A **draw** occurs when a **stalemate**, a **threefold repetition**, a **dead pos
 
 Figure 1: The initial chessboard position for a standard game of chess.
 
-A standard chessboard is an **8x8 grid** where the rows are referred to as **ranks (1-8)**, the columns are referred to as **files (a-h)**, and the cells are referred to as **squares**. Moreover, the chessboard contains an equal number of alternating **light squares** and **dark squares**. Note that square **a1** is always a dark square.
+A chessboard is an **8x8 grid** where the rows are referred to as **ranks (1-8)**, the columns are referred to as **files (a-h)**, and the cells are referred to as **squares**. 
 
-A square is referenced by its file-rank coordinate on a chessboard.
+A the chessboard contains an equal number of alternating **light squares** and **dark squares**.
 
-A square may either be **occupied by a single piece** or **unoccupied**.
+A square is referenced by its **file-rank coordinate** on a chessboard.
 
-A piece is a resource a player can move on their turn.
+A square may either be **occupied** by a single piece or **unoccupied**.
 
-A piece's **placement** is the square it occupies on the chessboard.
+Square a1 is always a dark square.
 
-A **position** is a unique configuration of all pieces that occupy a square on the chessboard.
+A **piece** is a **resource** that a player **can potentially move** on their turn.
+
+A piece's **placement** is the **square it occupies** on the chessboard.
+
+A **position** is a **unique configuration of all pieces that occupy a square** on the chessboard.
 
 A chess game could be interpreted as a **sequence of positions over time**.
 
-A chess game's initial position is shown in Fig. 1. 
+A chess game's **initial position** is shown in Fig. 1. 
 
-The set of white pieces and the set of black pieces initially have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙.
+The set of white pieces and the set of black pieces in a chess game's initial position have equal material: 1 **King**, 1 **Queen**, 2 **Bishops**, 2 **Knights**, 2 **Rooks**, and 8 **Pawns**.
 
 ## Taking Turns
-**White is always first**. 
+**White's turn** is always **first**. 
 
-A player must **make one legal move** on their turn. 
+A player must **make one legal move** on their turn to **advance the chess game**. 
 
-If a player does **not have any legal moves**, then the game **ends** in either a win for their opponent or a stalemate.
+If a player has **no legal moves**, then the game **ends** in either a win for their opponent by checkmate or a stalemate.
 
 ![chess_game_flow drawio](https://user-images.githubusercontent.com/18519341/210721851-998aaf79-3089-48c0-a77d-ae914200d673.png)
 
 Figure 2: The expected high-level flow of a typical chess game
 
 ## Checks
-A **check** condition is in effect once a player makes a move such that it exposes an attack on the opponent's king. 
+A **check** condition is in effect once a player makes a move such that it **exposes an attack on their opponent's king**. 
 
-When a player is **in check**, their moves are **strictly limited** to legal moves that **remove the check**. If no such moves exist, then their opponent wins by **checkmate**.
+When a player is **in check**, their are **strictly limited** to play **legal moves** that **remove the check**. If no such moves exist, then their opponent wins by checkmate.
 
-A player shall never make a move such that it **exposes** their own king to an immediate check in the subsequent position.
+A player shall never make a move such that it **exposes their own king** to an immediate check in the **subsequent position** of the chess game.
 
 # Legal Moves
 A move is a **change in placement** of at least **one piece**.  
 
-A move must **alter the subsequent position** of the chessboard. 
+A move must **alter the subsequent position** of the chess game. 
 
 A move shall never **violate the movement rules of the moved piece**. 
 
@@ -82,7 +86,7 @@ calculateLegalMoves(position, color):
 ```
 
 ## Piece Movement Options
-A piece can only occupy up to one square in any given position.
+A piece can only **occupy up to one square** in any given position.
 
 A piece can never be placed onto a square that is currently occupied by a same-color piece in any subsequent position.
 
@@ -90,13 +94,13 @@ A piece can never be placed onto a square such that it exposes its same-color ki
 
 A piece is said to **travel** to a square when it is placed onto an currently unoccupied square in the subsequent position.
 
-A piece is said to **capture** onto a square when it is placed onto square such that it results in the removal of a piece from the chessboard in the subsequent position.
+A piece is said to **capture** onto a square when it is placed onto square such that it results in the removal of a piece from the subsequent position.
+
+A piece that gets captured is immediately removed from the subsequent position.
 
 A piece can only capture opposite-color pieces in any given position. 
 
-A piece that gets captured is immediately removed from the chessboard in the subsequent position.
-
-Each piece class has a unique set of movement rules on top of this.
+Each piece class has a unique set of movement rules on top of the above.
 
 ## The King
 A King may travel to exactly one square away from its current placement in any direction (horizontally, vertically, diagonally) unless a piece intervenes in the position. 
