@@ -16,7 +16,7 @@ The assignment of player **roles** is made **arbitrarily** before a game begins.
 
 A player **wins** a chess game if they **checkmate** their opponent's king or if their opponent **resigns**. 
 
-A player **wins** a chess game that incorporates time controls if their opponent's **timer runs out**. 
+A player may also **win** a chess game that incorporates time controls if their opponent's **timer runs out**. 
 
 A **draw** occurs when a **stalemate**, a **threefold repetition**, a **dead position**, or a **draw agreement** is reached. 
 
