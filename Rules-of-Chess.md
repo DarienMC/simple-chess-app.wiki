@@ -50,7 +50,7 @@ A player cannot make a move such that it **exposes** its own king to an immediat
 # Legal Moves
 A move must always **alter the subsequent position** of the chessboard. 
 
-A move must always involve a **change in placement** of at least **one piece onto a square they are not currently occupying**.  
+A move must always involve a **change in placement** of at least **one piece**.  
 
 A move **never violates the movement rules of any individual piece**. 
 
