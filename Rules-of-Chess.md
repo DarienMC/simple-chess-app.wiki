@@ -70,7 +70,7 @@ A move is a **change in placement** of at least **one piece**.
 
 A move must **alter the subsequent position** of the chess game. 
 
-A move shall never **violate the movement rules of the moved piece**. 
+A move shall never **violate the movement rules of a moved piece**. 
 
 A player's **set of legal moves** in any given position is **partitioned** by the **possible movement options of each of their pieces**.
 
