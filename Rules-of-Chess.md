@@ -27,17 +27,21 @@ Figure 1: The initial chessboard position for a standard game of chess.
 
 A standard chessboard is an **8x8 grid** where the rows are referred to as **ranks (1-8)**, the columns are referred to as **files (a-h)**, and the cells are referred to as **squares**. Moreover, the chessboard contains an equal number of alternating **light squares** and **dark squares**. Note that square **a1** is always a dark square.
 
-A square may either be **unoccupied** or **occupied by a single piece**.
+A square is referenced by its file-rank coordinate on a chessboard.
 
-A set of **white pieces** and **black pieces** initially **occupy specific squares** as shown in Fig. 1. 
+A square may either be **occupied by a single piece** or **unoccupied**.
 
-The set of white pieces and the set of black pieces initially have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙.
+A piece is a resource a player can move on their turn.
 
-A **position** is a configuration of all pieces that occupy squares on the chessboard.
+A piece's **placement** is the square it occupies on the chessboard.
 
-A piece's **placement** is the square it occupies on the chessboard, if any.
+A **position** is a configuration of all pieces that occupy a square on the chessboard on a given turn.
 
 A chess game could be interpreted as a **sequence of positions over time**.
+
+A chessboard's initial position is shown in Fig. 1. 
+
+The set of white pieces and the set of black pieces initially have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙.
 
 ## Taking Turns
 **White is always first**. 
