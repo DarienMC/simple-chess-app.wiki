@@ -39,7 +39,7 @@ A **position** is a configuration of all pieces that occupy a square on the ches
 
 A chess game could be interpreted as a **sequence of positions over time**.
 
-A chessboard's initial position is shown in Fig. 1. 
+A chess game's initial position is shown in Fig. 1. 
 
 The set of white pieces and the set of black pieces initially have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙.
 
