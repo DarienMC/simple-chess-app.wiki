@@ -27,7 +27,7 @@ Figure 1: The initial chessboard position for a standard game of chess.
 
 A chessboard is an **8x8 grid** where the rows are referred to as **ranks (1-8)**, the columns are referred to as **files (a-h)**, and the cells are referred to as **squares**. 
 
-A the chessboard contains an equal number of alternating **light squares** and **dark squares**.
+A chessboard contains an equal number of alternating **light squares** and **dark squares**.
 
 A square is referenced by its **file-rank coordinate** on a chessboard.
 
