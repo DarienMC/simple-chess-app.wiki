@@ -25,13 +25,13 @@ A **draw** occurs when a **stalemate**, a **threefold repetition**, a **dead pos
 
 Figure 1: The initial chessboard position for a standard game of chess.
 
-A standard chessboard is an **8x8 grid** where the rows are referred to as **ranks (1-8)**, the columns are referred to as **files (a-h)**, and the cells are referred to as **squares**. Each square may either be **unoccupied** or **occupied by a single piece**.
+A standard chessboard is an **8x8 grid** where the rows are referred to as **ranks (1-8)**, the columns are referred to as **files (a-h)**, and the cells are referred to as **squares**. Moreover, the chessboard contains an equal number of alternating **light squares** and **dark squares**. Note that square **a1** is always a dark square.
 
-A set of **white pieces** and **black pieces** initially occupy **specific squares** as shown in Fig. 1. 
+A square may either be **unoccupied** or **occupied by a single piece**.
+
+A set of **white pieces** and **black pieces** initially **occupy specific squares** as shown in Fig. 1. 
 
 The set of white pieces and the set of black pieces initially have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙.
-
-Moreover, the chessboard contains an equal number of alternating **light squares** and **dark squares**. Note that square **a1** is always a dark square.
 
 A piece's **placement** is its location with respect to the chessboard.
 
