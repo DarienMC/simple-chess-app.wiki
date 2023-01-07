@@ -33,9 +33,9 @@ A set of **white pieces** and **black pieces** initially **occupy specific squar
 
 The set of white pieces and the set of black pieces initially have equal material: 1 **King** ♔, 1 **Queen** ♕, 2 **Bishops** ♗, 2 **Knights** ♘, 2 **Rooks** ♖, and 8 **Pawns** ♙.
 
-A piece's **placement** is its location with respect to the chessboard.
-
 A **position** is a configuration of all pieces that occupy squares on the chessboard.
+
+A piece's **placement** is the square it occupies on the chessboard, if any.
 
 A chess game could be interpreted as a **sequence of positions over time**.
 
