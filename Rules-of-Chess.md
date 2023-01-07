@@ -90,7 +90,7 @@ A piece can only **occupy up to one square** in any given position.
 
 A piece can never be placed onto a square that is currently occupied by a same-color piece in any subsequent position.
 
-A piece can never be placed onto a square such that it exposes its same-color king to an immediate check in the subsequent position. 
+A piece can never be placed onto a square such that it exposes a same-color king to an immediate attack in the subsequent position. 
 
 A piece is said to **travel** to a square when it is placed onto an currently unoccupied square in the subsequent position.
 
