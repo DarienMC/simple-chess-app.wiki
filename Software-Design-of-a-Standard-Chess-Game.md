@@ -40,29 +40,31 @@ A **Position** has a fixed-sized two-dimensional list `pieces` with elements of 
 * Number of `rows` is 8 by default.
 * A `columns`x`rows` array of Pieces
 
-A **Position** has a `turn index` of type Integer.
+A **Position** has a `turn_index` of type Integer.
 * Index 0 for White by default. Index 1 for Black by default.
 
 A **Position** has an `in_check` of type Boolean.
 
-A **Position** has a list of `legal moves` of type Move.
+A **Position** has a list of `legal_moves` of type Move.
 
-A **Position** has a method to `calculate legal moves` that returns a list of type Move.
+A **Position** has a method to `calculate_legal_moves()` that returns a list of type Move.
 
 ***
 
 A **Move** has a `piece` of type Piece.
 
-A **Move** has an 2-tuple `initial square` of type (Integer, Integer).
+A **Move** has an 2-tuple `initial_square` of type (Integer, Integer).
 * the 0-element is a `column`
 * the 1-element is a `row`
 
-A **Move** has a 2-tuple `destination square` of type (Integer, Integer).
+A **Move** has a 2-tuple `destination_square` of type (Integer, Integer).
 * the 0-element is a `column`
 * the 1-element is a `row`
 
 ***
 
-A **Piece** has a 2-tuple `occupied square` of type (Integer, Integer).
+A **Piece** has a 2-tuple `occupied_square` of type (Integer, Integer).
+* the 0-element is a `column`
+* the 1-element is a `row`
 
 A **Piece** has a `has_moved` of type Boolean.
