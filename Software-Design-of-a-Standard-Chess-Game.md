@@ -65,4 +65,4 @@ A **Move** has a 2-tuple `destination square` of type (Integer, Integer).
 
 A **Piece** has a 2-tuple `occupied square` of type (Integer, Integer).
 
-A **Piece** has a **has_moved** of type Boolean.
+A **Piece** has a `has_moved` of type Boolean.
