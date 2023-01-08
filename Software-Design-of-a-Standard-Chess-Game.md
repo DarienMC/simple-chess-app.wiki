@@ -63,6 +63,9 @@ A **Move** has a 2-tuple `destination_square` of type (Integer, Integer).
 
 ***
 
+A **Piece** has a `color` of type Integer.
+* color 0 for White by default. color 1 for Black by default.
+
 A **Piece** has a 2-tuple `occupied_square` of type (Integer, Integer).
 * the 0-element is a `column`
 * the 1-element is a `row`
