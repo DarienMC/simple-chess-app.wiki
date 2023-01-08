@@ -1,8 +1,8 @@
 > Note that we want to keep **modularity**, **space optimization**, and **future-proofing** in mind. We should think of how to maximize re-use of code to implement **puzzles**, chess **variants**, and chess **bots** at a later time. 
 
-A **Player** has a _unique_ `ID` of type String.
+A **Player** has a _unique_ `name` of type String.
 
-A **Player** has an `chess elo rating` of type Integer.
+A **Player** has an `elo` of type Integer.
 
 ***
 
@@ -11,19 +11,17 @@ A **Chess Game** has _exactly two_ `players` of type **Player** in sequential or
 
 A **Chess Game** has _exactly one_ `state` of enum **Chess Game State**.
 
-A **Chess Game** has _exactly one_ **position** of type **Position**.
+A **Chess Game** has _exactly one_ `current_position` of type **Position**.
 
 A **Chess Game** has _many_ **moves** in sequential order of type **Move**.
 
-A **Chess Game** has a method `initialize()` that sets the `current_position` to a default initial position and other rules of the game.
-
-A **Chess Game** has a method `calculate_subsequent_position(Move move)` that returns a `subsequent_position` of type Position.
+A **Chess Game** has a method `calculate_subsequent_position(Move move)` that sets its `current_position` to the `subsequent_position` after a `move`.
 
 A **Chess Game** has a `play()` method that: 
 * while `state` == `ChessGameState.in_progress`:
   * if Position `current_position.legal_moves` is not empty:
   * wait for Player `players[current_position.turn_index]` to select a Move `move` from `current_position.legal_moves`.
-  * set `current_position` = `calculate_subsequent_position(move)`
+  * `calculate_subsequent_position(move)`
   * else 
     * if `current_position.in_check`:
       * if `current_position.turn_index` == `0` then set `state` = `win_for_White`
