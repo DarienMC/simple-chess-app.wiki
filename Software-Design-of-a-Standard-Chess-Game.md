@@ -1,0 +1,1 @@
+> Note that we want to keep **modularity**, **space optimization**, and **future-proofing** in mind. We should think of how to maximize re-use of code to implement **puzzles**, chess **variants**, and chess **bots** at a later time. 
