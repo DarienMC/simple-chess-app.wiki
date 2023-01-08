@@ -53,14 +53,16 @@ A **Position** has a method to `calculate legal moves` that returns a list of ty
 
 A **Move** has a `piece` of type Piece.
 
-A **Move** has an 2-tuple `initial square` of type (Integer, Integer)
+A **Move** has an 2-tuple `initial square` of type (Integer, Integer).
 * the 0-element is a `column`
 * the 1-element is a `row`
 
-A **Move** has a 2-tuple `destination square` of type (Integer, Integer)
+A **Move** has a 2-tuple `destination square` of type (Integer, Integer).
 * the 0-element is a `column`
 * the 1-element is a `row`
 
 ***
 
-A **Piece** has a 2-tuple `occupied square` of type (Integer, Integer)
+A **Piece** has a 2-tuple `occupied square` of type (Integer, Integer).
+
+A **Piece** has a **has_moved** of type Boolean.
