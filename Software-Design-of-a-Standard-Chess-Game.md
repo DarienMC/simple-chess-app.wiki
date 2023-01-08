@@ -59,7 +59,7 @@ A **Move** has an 2-tuple `initial square` of type (Integer, Integer)
 
 A **Move** has a 2-tuple `destination square` of type (Integer, Integer)
 * the 0-element is a `column`
-* the 1-element is a `column`
+* the 1-element is a `row`
 
 ***
 
