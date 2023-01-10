@@ -37,6 +37,18 @@ A **Position** has a fixed-sized two-dimensional list `pieces` with elements of 
 * Number of `columns` is 8 by default.
 * Number of `rows` is 8 by default.
 * A `columns`x`rows` array of Pieces
+* Square a1 is `pieces[0][0]`
+
+|     |  0  |  1  |  2  |  3  |  4  |  5  |  6  |  7  |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|**0**|  R  |  P  |     |     |     |     |  P  |  R  |
+|**1**|  N  |  P  |     |     |     |     |  P  |  N  |
+|**2**|  B  |  P  |     |     |     |     |  P  |  B  |
+|**3**|  Q  |  P  |     |     |     |     |  P  |  Q  |
+|**4**|  K  |  P  |     |     |     |     |  P  |  K  |
+|**5**|  B  |  P  |     |     |     |     |  P  |  B  |
+|**6**|  N  |  P  |     |     |     |     |  P  |  N  |
+|**7**|  R  |  P  |     |     |     |     |  P  |  R  |
 
 A **Position** has a `turn_index` of type Integer.
 * Index 0 for White by default. Index 1 for Black by default.
