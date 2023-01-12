@@ -63,10 +63,6 @@ A **Position** has a method to `calculate_legal_moves()` that returns a list of 
 
 A **Move** has a `piece` of type Piece.
 
-A **Move** has an 2-tuple `initial_square` of type (Integer, Integer).
-* the 0-element is a `column`
-* the 1-element is a `row`
-
 A **Move** has a 2-tuple `destination_square` of type (Integer, Integer).
 * the 0-element is a `column`
 * the 1-element is a `row`
