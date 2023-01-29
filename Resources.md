@@ -1,0 +1,1 @@
+[1] Peter E. Jones, Feb 09, 2017. GENERATING LEGAL CHESS MOVES EFFICIENTLY, retrieved from https://peterellisjones.com/posts/generating-legal-chess-moves-efficiently/ on January 29, 2023
